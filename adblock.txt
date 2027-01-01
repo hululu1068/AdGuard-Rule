@@ -2,8 +2,8 @@
 ! Title: AdRules AdBlock List
 ! Expires: 12h (update frequency)
 ! Description: Merge from EasyList,EasyListChina etc. and Add Some Rules.
-! ! Version: 2027-01-01 03:14:03(GMT+8)
-! Total count: 108469
+! ! Version: 2027-01-01 12:35:24(GMT+8)
+! Total count: 108431
 ###AC_ad
 ###Ad-Container
 ###Ad-Content
@@ -51,7 +51,6 @@
 ###ad-250x300
 ###ad-3
 ###ad-300
-###ad-300a
 ###ad-300x250
 ###ad-300x250-wrapper
 ###ad-4
@@ -594,6 +593,7 @@
 ###show-ad
 ###showAd
 ###side-ad
+###side-ads
 ###sideAD
 ###sideAd1
 ###sideAd2
@@ -973,6 +973,7 @@
 ##.ad-rotator
 ##.ad-row
 ##.ad-s
+##.ad-scroll
 ##.ad-section
 ##.ad-sep
 ##.ad-separator
@@ -1138,6 +1139,7 @@
 ##.adSection
 ##.adSense
 ##.adServer
+##.adSizer
 ##.adSky
 ##.adSlot
 ##.adSlotAdition
@@ -1275,6 +1277,7 @@
 ##.adblock__banner
 ##.adbottom
 ##.adbox-rectangle
+##.adbox-topbanner
 ##.adbox1
 ##.adbox2
 ##.adbox_310x400
@@ -1456,6 +1459,7 @@
 ##.ads_wide
 ##.ads_wrap
 ##.adsanity-alignnone
+##.adsarea
 ##.adsblock
 ##.adsbox970x90
 ##.adsbyadop
@@ -1828,6 +1832,7 @@
 ##.cazAd
 ##.center-ad
 ##.centerAd
+##.centerad
 ##.channel_ad_2016
 ##.cl-ad-billboard
 ##.clearfix > a > IMG[referrerpolicy='no-referrer'][src]:not([style='display: block;'])
@@ -1904,6 +1909,7 @@
 ##.display-ad
 ##.displayAd
 ##.display_ad
+##.div-gpt-ad:not([style^="width: 1px; height: 1px;"])
 ##.div_pop
 ##.divads
 ##.dotcom-ad
@@ -1940,6 +1946,7 @@
 ##.fig-ad-content
 ##.first_post_ad
 ##.fixadheightbottom
+##.fixed-ads
 ##.fixed_ad
 ##.fixed_adslot
 ##.floating-ads
@@ -1966,6 +1973,7 @@
 ##.full-width-ad
 ##.fullWidthAd
 ##.full_AD
+##.fullpage-ad
 ##.g-ad
 ##.g1-advertisement
 ##.g_ad
@@ -1986,6 +1994,7 @@
 ##.gnt_tbr.gnt_tb
 ##.gnt_x
 ##.gnt_x__lbl
+##.goads
 ##.googads
 ##.google-2ad-m
 ##.google-ad
@@ -2062,6 +2071,7 @@
 ##.home-ad-region-1
 ##.home-top-ad
 ##.homeAd
+##.homepage-ad
 ##.horizontal-ad
 ##.horizontal-advert-container
 ##.horizontal-banner
@@ -3445,7 +3455,6 @@ $3p,xhr,domain=faselhd.cafe|faselhd-watch.shop,badfilter
 $csp=child-src 'none'; frame-src 'self' *; worker-src 'none',domain=fileone.tv|theappguruz.com
 $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vidoza.net
 $csp=script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: www.googletagmanager.com *.google.com *.gstatic.com www.google-analytics.com *.googleapis.com *.disqus.com *.disquscdn.com code.jquery.com *.cloudflare.com cdn.streamroot.io cdn.jsdelivr.net vjs.zencdn.net cache.hollywood.to static.hollywood.to,domain=stream1.me|streamz.cc,badfilter
-$csp=script-src 'self' data: 'unsafe-inline' 'unsafe-hashes' 'unsafe-eval',domain=thumbs.pro
 $domain=adserver.juicyads.com
 $image,3p,denyallow=cdn77.org|globalcdn.co|others-cdn.com|rncdn7.com|sb-cd.com|stream.highwebmedia.com|thumb.live.mmcdn.com|upsiloncdn.net|xvideos-cdn.com|youjizz.com|ypncdn.com,domain=pussyspace.com|pussyspace.net
 $image,script,stylesheet,subdocument,3p,xhr,domain=animepahe.com,badfilter
@@ -3555,6 +3564,8 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 &event_name=page_view&
 &event_name=view_item_list&
 &ga_blocked=$image
+&gtm=*&cx=
+&gtm=*&gcd=
 &gtm=*&tag_exp=
 &hitType=pageview&
 &http_referer=$script,xmlhttprequest,domain=~biletomat.pl|~facebook.com|~jobscore.com
@@ -5185,6 +5196,7 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 /bootstrap/metrics.js
 /botd.gif?
 /bottomad.png$image
+/bottomads.js$script
 /bower_components/fp/fp.js
 /bpsma.js
 /branchMetrics.js
@@ -6310,6 +6322,7 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 /leadgen/ga.js
 /leadtag.js
 /leage.google.tracker.js
+/leftad.png$image
 /legion-advertising-atlasastro/*$script
 /lhnhelpouttab-current.min.js
 /li.blogtrottr.com/imp?$image
@@ -7098,6 +7111,7 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 /r.rakuten.co.jp/*.gif$image
 /r.rnc?
 /r/collect?
+/rad_singlepageapp.js$script
 /radar/trace?
 /rainbow/master-js
 /random.js$script,domain=lookmovie.*|uppit.ml
@@ -8091,7 +8105,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 /web_analytics/*
 /web_answertip.js
 /web_traffic_capture.js
-/webads/*$image,domain=~cccc.edu|~meatingplace.com
 /webcounter/*
 /webdig.js
 /webdig_test.js
@@ -8636,12 +8649,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 4everproxy.com##+js(no-setInterval-if, document.createElement, 500)
 4f.to,furbooru.org###imagespns
 4fuk.me##+js(prevent-fetch, pagead2.googlesyndication.com)
-4gay.fans###page > .mobile[style*="text-align:center"]
-4gay.fans##.video-wrap > div[class^="video-"] > div[style*="text-align:center"]
-4gay.fans##.video-wrap ~ div.mobile[style*="text-align:center;clear:both"]
-4gay.fans##div.alldevices[style*="text-align:center"]:has(> ins[data-width])
-4gay.fans##div.flex > .clearfix.alldev:has(> .loop-item ins[data-width])
-4gay.fans,anime-planet.com##.video-banner
 4khd.com##.centbtd
 4khd.com,uuss.uk##+js(no-setTimeout-if, localStorage)
 4kporn.xxx,alotporn.com,amateurporn.co,camstreams.tv,crazyporn.xxx,danude.com,fpo.xxx,hentai0day.com,hoes.tube,scatxxxporn.com,xasiat.com##.footer-margin
@@ -9273,7 +9280,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||ad.doubleclick.net/ddm/$popup,domain=billiger.de|creditcard.com.au|debitcards.com.au|finder.com|finder.com.au|findershopping.com.au|guide-epargne.be|legacy.com|mail.yahoo.com|nytimes.com|spaargids.be|whatphone.com.au
 @@||ad.doubleclick.net/ddm/ad/*$domain=fyi.tv
 @@||ad.doubleclick.net/ddm/ad/*$domain=twitch.tv,3p
-@@||ad.doubleclick.net/ddm/ad/*$domain=wiltshiretimes.co.uk|gazetteandherald.co.uk|theboltonnews.co.uk|oxfordmail.co.uk|swindonadvertiser.co.uk|southwalesargus.co.uk
 @@||ad.doubleclick.net/ddm/clk/*http$popup
 @@||ad.doubleclick.net/ddm/pfadx/$object-subrequest,domain=play.tv|playtv.fr
 @@||ad.doubleclick.net/ddm/trackclk/*http$popup
@@ -9360,7 +9366,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||ads.allegro.pl^$domain=ads.allegro.pl
 @@||ads.api.24ur.si/adserver/banner/vast.php$domain=24ur.com
 @@||ads.atmosphere.copernicus.eu^$popup
-@@||ads.ayads.co/ajs.php?zid=$domain=411mania.com
 @@||ads.burdadigital.cz/sites/default/files/public/burda_ads/prod/dist/$domain=g.cz|lifee.cz|marianne.cz|nkz.cz|svetzeny.cz
 @@||ads.elevateplatform.co.uk^$popup
 @@||ads.exoclick.com/ads.js$domain=sss.xxx|hdzog.com|hclips.com
@@ -9448,7 +9453,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||adv.gpm-digital.com/crossdomain.xml$object-subrequest,domain=carambatv.ru
 @@||adv.gpm-digital.com/crossdomain.xml$object-subrequest,domain=rutube.ru
 @@||adv.lack-girl.com^$popup
-@@||adv.svo.aero/wifi_svo/*$domain=svo.aero
 @@||adv.welaika.com^$popup
 @@||advert-serv.johnmorris.me/adserver/adlogger_tracker.php$subdocument,script,domain=www.terrarium.com.pl
 @@||advert.com/advert$image,domain=mupvl.us
@@ -9681,7 +9685,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||assets.adobedtm.com/extensions/*/AppMeasurement.min.js$domain=bestbuy.ca|identity.healthsafe-id.com|nbc.com|subwy.com|tatamotors.com|usanetwork.com
 @@||assets.bilsyndication.com/prebid/default/prebid-$domain=atozmath.com
 @@||assets.bilsyndication.com/prebid/default/prebid-7.31.0.js$domain=atozmath.com
-@@||assets.bilsyndication.com/widget/$image,domain=atozmath.com
 @@||assets.connatix.com/Elements/*/jw-player-skin_testing.js$domain=pagesix.com
 @@||assets.ctfassets.net^$media,domain=ads.spotify.com
 @@||assets.evolutionadv.it/optiload/*/optiload_video.min.js$domain=adnkronos.com
@@ -9787,7 +9790,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||bitonplay.com/js/ads.js$script
 @@||bitvid.sx/banner.php$script
 @@||bitzfree.com/js/*.js$script
-@@||biz.yelp.com/ads?$popup
 @@||bizx.info$domain=sourceforge.net
 @@||bjjhq.com/HttpCombiner.ashx?$script,~third-party
 @@||blackbaud.net/proxy/api/track/
@@ -10053,7 +10055,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||chili.com/api/v*/ad-manager/avod/metadata?*videoAssetId=
 @@||chompers.io/ads.js
 @@||choralia.net/anymanagerrecover.js
-@@||chycor.co.uk/cms/advert_search_thumb.php$image,domain=chycor.co.uk
 @@||ci-mpsnare.iovation.com/snare.js$domain=equifax.ca
 @@||cinehd.app^$generichide
 @@||cinema.pia.co.jp/img/ad/$image,~3p
@@ -10775,7 +10776,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||googletagservices.com/tag/js/gpt.js$domain=edition.cnn.com
 @@||googletagservices.com/tag/js/gpt.js$domain=fukuishimbun.co.jp
 @@||googletagservices.com/tag/js/gpt.js$domain=ikitesurf.com
-@@||googletagservices.com/tag/js/gpt.js$domain=infocar.ua
 @@||googletagservices.com/tag/js/gpt.js$domain=ndtv.in
 @@||googletagservices.com/tag/js/gpt.js$domain=topuniversities.com
 @@||googletagservices.com/tag/js/gpt.js$domain=weather.com
@@ -11332,7 +11332,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||litvp.com/checkStatus/$domain=emturbovid.com
 @@||litvp.com/creatDownload$domain=emturbovid.com
 @@||live.b8b8.tv/watch/js/adview*.js$script,~third-party
-@@||live.lequipe.fr/thirdparty/prebid.js$~3p
 @@||live.primis.tech/content/$domain=manchestereveningnews.co.uk
 @@||live.primis.tech/content/omid/static/omid-session-client*.js$domain=apnews.com
 @@||live.primis.tech/content/omid/static/omid-session-client*.js$domain=glasgowlive.co.uk
@@ -12271,7 +12270,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||s-microsoft.com/mscc/statics/$script,domain=microsoft.com
 @@||s-pt.ppstatic.pl/o/js/pp-ads/ads.js
 @@||s.206ads.com/core.js$domain=androidauthority.com
-@@||s.206ads.com/js/data/androidauthority.com.js$domain=androidauthority.com
 @@||s.amazon-adsystem.com/aax2/apstag.js$xhr,domain=srnky.com|clksz.com|lnbzi.com|aii.sh|linegee.net|filecatchers.com|fcportables.com|fast-down.com
 @@||s.confluency.site/*.com/4/js/$script
 @@||s.jacquieetmichelelite.com/assets/popunder.js
@@ -12371,6 +12369,7 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||securepubads.g.doubleclick.net/pagead/managed/js/gpt/*/pubads_impl.js$domain=worldsurfleague.com
 @@||securepubads.g.doubleclick.net/pagead/ppub_config?$domain=purepeople.com
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=abccar.com.tw
+@@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=agario-play.com
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=bloomberg.com
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=cloudfam.io
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=crazygames.com|shellshock.io|minijuegos.com
@@ -12801,7 +12800,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||tiktok.com^$generichide
 @@||tiles.mapbox.com^$document
 @@||time.adp.com^$document
-@@||timeinc.net/people/static/mobile/j/tgx-ads.js$domain=people.com
 @@||timesofindia.indiatimes.com/ad-banner-zedo^
 @@||timvision.it/libs/fingerprint/fingerprint.js
 @@||tinyhomebuilders.com/scripts/ads.js
@@ -12833,7 +12831,6 @@ $xhr,3p,redirect-rule=noop.js,domain=bizjournals.com,script
 @@||torrage.info/torrent.php$popup,3p
 @@||torupload.com/token/gettoken.php$domain=torupload.com|nathanmichaelphoto.com
 @@||toweroffantasy-global.com/events/accounttransfer/public/js/fingerprint.js$~third-party
-@@||townhall.com/resources/dist/js/prebid-pjmedia.js$script,domain=pjmedia.com
 @@||townwork.net/js/AppMeasurement.js$~third-party
 @@||toyota.com/recall/static/js/custom/facebookPixel.js$~third-party
 @@||tpc.googlesyndication.com/archive/$image,subdocument,xhr,domain=adstransparency.google.com
@@ -13473,7 +13470,6 @@ ad.broadstreetads.com
 ad4msan.com##+js(abort-current-script, String.fromCharCode, decodeURIComponent)
 ada.org,globes.co.il,techcentral.ie,texteditor.co,versus.com##.topBanner
 adamtheautomator.com,laurelberninteriors.com,mediaite.com,packhacker.com,packinsider.com#@#.adthrive
-adblock.turtlecute.org##.test_block div[id$="_test"]
 adbuck.cc###col_publi
 addictinggames.com##+js(abort-current-script, document.createElement, /HTMLIFrameElement|JSON\[|_contentWindow/)
 addictivetips.com,argonauts.ca,automotive-fleet.com,businessfleet.com,cfl.ca,developer.mozilla.org,forbesindia.com,government-fleet.com,howsecureismypassword.net,icons8.com,ncaa.com,rigzone.com,schoolbusfleet.com,seekvectorlogo.net,snipercentral.com,wltreport.com##.top-banner
@@ -13707,7 +13703,6 @@ alternativeto.net##.border-official-partner
 alternativeto.net##.col-start-1:has([data-testid])
 alternativeto.net##.cuuummmonnnn
 alternativeto.net##.min-h-\[100vw\]
-alternativeto.net##[aria-label="Official partner"]
 alternativeto.net##div[aria-label="Official partner"]
 alternativeto.net##div[data-testid="adsense-wrapper"]
 alternativeto.net##div[data-testid="put-food-on-the-table"]
@@ -14114,7 +14109,6 @@ app.fileszero.com,viralharami.com,wstream.cloud##+js(abort-current-script, docum
 app.khaddavi.net##+js(prevent-fetch, adsbygoogle)
 app.neilpatel.com##+js(no-xhr-if, /googletagmanager\.com\/gtm\.js|static\.hotjar\.com/)
 app.tobari.moe##+js(no-setTimeout-if, show)
-appagg.com##main.global div[style^="width:100%;float:left;position:relative"]:has(> .under_head_title > ins.adsbygoogle)
 appchina.com###yyh-bottom
 appki.com.pl#@##adsense
 appledaily.com###ebBannerTopDiv + A[href^="http://bit.ly/"]
@@ -14141,7 +14135,6 @@ ar15.com,armageddonexpo.com,audiforums.com,f1gamesetup.com,ferrarichat.com,ford-
 arabic-for-nerds.com##+js(addEventListener-defuser, DOMContentLoaded, detect)
 arabic-for-nerds.com##+js(prevent-fetch, cookiebanner)
 arabic-toons.com##+js(abort-on-property-read, adsBlocked)
-arabrunnersteam.org###mdl-signup + div[id][class*=" "]
 arabseed.loan,arabseed.*,latlat.xyz,xstream.top,play.seriesgod.com,videocdnal24.xyz,zarato.top,gayvidsclub.com,pokemonlaserielatino.xyz,vipboxi.net,stbpnetu.xyz,filmcdn.top,vpge.link,opuxa.lat,troncha.lol,player.igay69.com,xtapes.to,player.streaming-integrale.com,vapley.top,cinecalidad.vip,fsohd.pro,vzlinks.com,younetu.org,diziturk.club,1069jp.com,gledajvideo.top,video.q34r.org,porntoday.ws,netuplayer.top,netu.ac,peliculas8k.com,hqq.ac,ekino-tv.link,nu6i-bg-net.com,yalapwl.xyz,xxxbestsites.com,xkeezmovies.com,cuevana.*,cuevana3.*,monstream.org,koreanbj.club,streaming-french.net,ytms.one,vaav.top,illimite-streaming.com,gratflix.org,netu.fshd.link,oyohd.one,xxvideoss.net,kitraskimisi.com,waaw1.tv,pajalusta.club,streamzz.*,xtapes.to,moovies.in,richhioon.eu,haes.tech,netu.in,vizplay.*,view47.*,streamplusvip.*,oyohd.com,hindilinks4uto.com,vidxhot.net,waaw.*,justswallows.com,meucdn.vip,yandexcdn.com,firstr0w.eu,hqq.*,streamz.*,3movs.com,alltube.tv,eporner.com,vivatube.com,verystream.com,ashemale.one,kaotic.com,alltube.pl##+js(abort-on-property-read, BetterJsPop)
 arabseed.me,arabseed.net##+js(abort-on-property-read, area51)
 arabseed.social##+js(noeval-if, targetUrls)
@@ -14173,6 +14166,7 @@ arenabg.com##div[id^="spot-"]
 arenda.az,globalinfo.az,sfera.az,metbuat.az##.ainsyndication
 argos.co.uk##.ds-c-grid-item:contains(Sponsored)
 argos.co.uk##[class^="styles__LazyHydrateCard-sc"]:has([class*="SponsoredBadge"])
+argos.co.uk##section.ds-c-carousel:has(span[class*="sponsoredBadge"])
 arhplyrics.in##+js(prevent-fetch, pagead2.googlesyndication.com)
 arigl.com##+js(no-window-open-if)
 arigl.com,cloudfam.io##+js(noeval-if, l.parentNode.insertBefore(s)
@@ -14886,7 +14880,6 @@ bing.com###b_wt_adepd
 bing.com###bingBrand
 bing.com###id_mobile
 bing.com##+js(json-prune, relatedAds)
-bing.com##.ad_cvr
 bing.com##.ad_sc
 bing.com##.ad_scpa
 bing.com##.adsMvCarousel
@@ -14993,7 +14986,6 @@ biznews.com,businessdailyafrica.com,coastreporter.net,financialexpress.com,irish
 bizz-streams2u.shop,sportshub.stream,mega4upload.net,animeworld.*,mitaku.net,harimanga.com,morganoperationface.com,tvpclive.com,torrentmac.net,anime-sanka.com,file4go.net,file4go.com,watchonlinemovies50.com.pk,strcloud.*,lugatv.com,dailyuploads.net,naijaray.com.ng,multifaucet.org,parisanime.com,otakufr.co,5movies.cloud,r2sa.net,vidbm.com,9putlocker.*,egydead.com,mcrypto.club,dlpsgame.*,vidbem.com,vidshar.net,filmypur.info,filmy4wap1.*,movies4me.*,vipstand.*,123moviesco.site,1kmovies.org,afilmyhouse.blogspot.com,antsmovies.com,maamusiq.com,movi.pk,akmm.linksme.xyz,uploadev.org,nbaup.live,goalup.live,moviedekho.in,sports24.*,batmanstream.*,manga.ae,veopartidos.net,trans.firm.in,clipwatching.*,gdirect.site,linksmore.site,world4ufree.*,langitfilm.*,mydownloadtube.*,speedvideo.net,moviesub.is,brbushare.xyz,1kmovies.*,manhwa18.net,usagoals.*,ikindlebooks.com,zplayer.live,gulf-up.com,ustream.to,thefitnesshints.com,hinlinks.club,gplinks.co,cloudvideo.tv,animeflvnet.com,animeflv.la,extreme-down.tv,vidsaver.net,repack-games.com,apkshrt.com,fusionmovies.to,gamepciso.com,playerbiasa.xyz,akwams.*,bdupload.asia,indishare.org,ilinks.in,egybest.*,filmvilag.me,bitfly.io,akwam.*,multicanais.com,upstream.to,readm.org,notube.net,gogo-stream.com,kissanime.nz,ouo.io,ffmovies.co,repackov.com,putlocker.style,manhwa18.com,mangatx.com,playtube.ws,iir.ai,bolssc.com,linkjust1.com,anonymous-links.com,jkanime.net,pcgamez-download.com,flvto.biz##+js(abort-current-script, String.fromCharCode, /emZnbG9hZGVk|break;case \$\.|break;case \d{1}/)
 bjd.com.cn##.screenad
 bjx.com.cn##.layer_right2
-blabber.buzz##.topfeed
 blackamericaweb.com,bossip.com,cassiuslife.com,charlieintel.com,dexerto.com,hiphopwired.com,madamenoire.com,newsone.com,tvone.tv###player-wrapper
 blackedraw.com,blacked.com##div[class^="TopBanner__"]:style(display: none !important;)
 blackedraw.com,blacked.com##header:style(top: 0px !important;)
@@ -15248,7 +15240,6 @@ brittanytotalunder.com,claireguessthousand.com,rebeccasciencestreet.com,nicholas
 bro.adcast.tech,bro.adcast.site###ads
 bro.adcast.tech,bro.adcast.site##.mask.adblock
 broadwayworld.com##+js(addEventListener-defuser, load, detectAdBlock)
-brobible.com##.bro_caffeine_wrap
 browser.lol##+js(no-setTimeout-if, window.getComputedStyle)
 browser.lol#@#.google-ads
 browserleaks.com###vpn_text
@@ -15390,7 +15381,6 @@ camhub.cc##+js(abort-on-property-read, initPop)
 camseek.tv##.navigation > ul.primary > li > a:not([href^="http://camseek.tv/"])
 camslib.com##.my-2:has(> div.border-top > div.bg-white:contains(partners videos))
 camsmut.com##+js(addEventListener-defuser, click, clk)
-camsmut.com##a[class*="noselect no-drag"][href^="/g/chat"]
 camsoda.com##div[class*="adHolder"]
 camsoda.com##div[class^="AdsRight-"]
 camsrip.com##+js(prevent-fetch, pagead2.googlesyndication.com)
@@ -15667,7 +15657,6 @@ chicago.suntimes.com##.Page-above
 chili.com##+js(no-xhr-if, /ad-manager/avod/metadata)
 china.cn##.ltp_box
 chinaacc.com##.leftBox
-chinagadgetsreviews.com##aside[aria-label="Partners and advertisement"]
 chinagwy.org##.ewm0610
 chinakaoyan.com##.side-wx
 chinaso.com###Fixed_app
@@ -15793,6 +15782,7 @@ claudelog.com##+js(no-setTimeout-if, /OfferwallSessionTracker|showContentGate|ad
 claudelog.com##+js(set-session-storage-item, pageVisitCount, 5)
 cle0desktop.blogspot.com##+js(abort-on-property-read, popunder)
 cleantechnica.com##center:has(> bold:contains(Advertisement))
+click2houston.com,clickondetroit.com,clickorlando.com,ksat.com,local10.com,news4jax.com,wsls.com##.floatingWrapper
 click2houston.com,clickondetroit.com,clickorlando.com,ksat.com,news4jax.com,wsls.com#@#.ac-widget-placeholder
 click2houston.com,clickondetroit.com,clickorlando.com,ksat.com,news4jax.com,wsls.com#@#.anyClipWrapper
 clickhole.com,lifehacker.com,splinternews.com,avclub.com,deadspin.com,gizmodo.com,jalopnik.com,jezebel.com,kotaku.com,qz.com,theinventory.com,theonion.com,theroot.com,thetakeout.com###sidebar_wrapper > div[class] > div[class] > div[class]:has( div[class] > .ad-container)
@@ -15998,7 +15988,6 @@ comick.art,comick.live##.ads-banner-container
 comidoc.net##+js(prevent-fetch, www3.doubleclick.net)
 comix.*,comix.ws,animekai.*,animekai.la,animekai.gs,animekai.fo,animekai.fi,comix.to,anikai.to##body > a[target="_blank"][style^="position:"][style*="z-index:"]
 comix.to##.rpage-chap-ending__banner
-comix.to##.text-center > a[href*="?utm_source"]
 comix.to,anikai.to##+js(no-setInterval-if, /\+3e4>.*<0\)\){var/, 3000)
 comixzilla.com##+js(abort-current-script, document.createElement, .parentNode.insertBefore()
 comohoy.com###contenthide > a[target="_blank"]
@@ -16318,6 +16307,9 @@ daftporn.com###lay1
 daftporn.com##.abovePlayer
 daftporn.com##.classban
 daftporn.com##.rightcolumn
+daftporn.com##.rightcolumnthumbs
+daftporn.com##.rightlinks1
+daftporn.com##.rightlinks2
 daftporn.com##div[class^="belowplayer"]
 daijiworld.com##.col-md-2 > div.small-sidebar:has(> div > a[href="http://northernsky.in/"])
 daijiworld.com##.hidden-xs > [href]
@@ -16338,6 +16330,7 @@ dailyboulder.com##+js(no-setTimeout-if, /siteAccessNotification|AdBlockDetector/
 dailyboulder.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 dailycaller.com###dailycaller_incontent_1
 dailycaller.com###dailycaller_incontent_2
+dailycaller.com###dailycaller_incontent_3
 dailycaller.com##+js(set-constant, dc.adfree, true)
 dailycaller.com##+js(set-constant, dc_noads_page, true)
 dailycaller.com##.dailycaller_adhesion
@@ -16541,11 +16534,11 @@ denik.cz,koktejl.cz##.content-box-wrap:has(> .content-box-wrap__inner--placehold
 denofgeek.com##.ad-dog
 denverbroncos.com##+js(abort-on-stack-trace, document.querySelector, checkVisibility)
 deployhappiness.com,dmitrysotnikov.wordpress.com,faravirusi.com,freedom-shift.net,lovepanky.com,markekaizen.jp,netafull.net,photopoint.com.ua,posh-samples.com#@#.category-ad:not(html):not(body)
-depressionforums.org###tdi_72
 dermnetnz.org##.advertisement__wrap
 dermnetnz.org##.trendMD
 derpibooru.org###imagespns
 desi-porn.tube##+js(remove-node-text, script, utm_mapping)
+desi-porn.tube##.content > div > div[class]:has(> .wrapper:only-child > div[class]:first-child + div[class]:last-child > div[class]:only-child > .da-container)
 desi-porn.xyz,desi-porn.tube,shemalez.*##.content > div > .wrapper + div[class]
 desidime.com##div[id^="div-ad"]
 designparty.sx##+js(abort-on-property-read, Barracuda)
@@ -16567,8 +16560,6 @@ detik.com#@#.banner_reg
 dev.to##.js-billboard
 dev.to##.js-billboard-container
 dev.to##div[data-display-unit]:has(span:contains(Promoted))
-deve-point.com###adblock-overlay:style(display: none !important;)
-deve-point.com##body:style(overflow: auto !important;)
 deve-point.com#@#.google-ad
 developer.mozilla.org##.page-layout__banner
 developers.google.com#@##google-ads
@@ -16753,7 +16744,6 @@ doci.pl##+js(set-constant, ads_unblocked, true)
 doci.pl##iframe#doublebillboard-1:not(:has(>*)):style(width: 1px !important;)
 docin.com##.moneyBox
 docomo.ne.jp,hicbc.com#@#.ad-label
-docs.picotorrent.org##.ethical-sidebar
 docsach24.co##+js(prevent-fetch, pagead2.googlesyndication.com)
 docsmall.com##+js(set-constant, adsbygoogle.loaded, true)
 docsmall.com##.modal-connection.show
@@ -17049,7 +17039,6 @@ ebd.cda.pl##+js(no-window-open-if, 0, cda.pl)
 eboblack.com,teenxy.com##.out_lnk
 ebony8.com##.primary > li.pignu
 ebony8.com##span[id*="Native-Ad"]
-ebooksyard.com##.ai-viewports:remove()
 ecardcutter.in##+js(addEventListener-defuser, DOMContentLoaded, adblock)
 ecchi.animeron.tv###confirmBox
 ecchi.animeron.tv###confirmOverlay
@@ -17430,7 +17419,6 @@ evaki.fun,sportshub.to,sportnews.to##+js(prevent-fetch, adsbygoogle.js)
 eventbrite.com##div[class*="__feedCardCell"]:has([class*="EventCardPromoted"])
 everexam.in##+js(no-setInterval-if, /.\.display\s?==\s?'hidden'[\s\S]*?.\.visibility\s?==\s?'none'/)
 everia.club##+js(abort-current-script, atob, push)
-every.to###main-content > section.py-6 > .border:has(> div.text-center > a[href="mailto:sponsorships@every.to"])
 everydayporn.co##+js(remove-node-text, script, serve.everydayporn.co)
 everydayporn.co,bussyhunter.com,hdtube.porn,yourporngod.com,theporngod.com##+js(set-constant, flashvars.adv_pre_vast_alt, '')
 everyeye.it###topskin_clicktag
@@ -18105,6 +18093,7 @@ footybite.to,givemenbastreams.com##+js(abort-current-script, setTimeout, admc)
 forbes.com###ad-block-detected:style(display: none !important;)
 forbes.com###featured-partners
 forbes.com##.main-content--body:style(padding-top: unset !important;)
+forbes.com##.profile-sidebar__sticky-container
 forbes.com##.vestpocket
 forbes.com##.zephr-ad-block-detected-backdrop:style(display: none !important;)
 forbes.com##[data-id="ad-container"]
@@ -18328,6 +18317,7 @@ freetv.studio##.items-center.flex-col:has(> div > [rel~="sponsored"])
 freeupscmaterials.org#@#.quads-location
 freeuseporn.com##a:has(svg[class*="lucide-chevron-right"]):not([href^="/"])
 freeuseporn.com##div:has(> iframe)
+freeuseporn.com##section > div > div:has(h2:contains(Friends))
 freeuseporn.com##section:contains(Sponsor)
 freevideo.cz##.detail-banner
 freevideo.cz##.section__content.videos > .video[data-autofill="placenky"]
@@ -18774,7 +18764,6 @@ getintopc.com,tech-platform.info##+js(set-constant, qckyta, false)
 getintoway.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 getmodsapk.com##+js(no-window-open-if)
 getmodsapk.com,paypal.com###ad-container
-getmyuni.com##.horizontalRectangle
 getpaidtowritearticle.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 getsubs.cc##+js(remove-class, volatile, a.btn)
 getsubs.cc##+js(set-attr, a.btn[href][data-href^="/get_"], href, [data-href])
@@ -18847,6 +18836,7 @@ giveawayoftheday.com##div[class*="_ab aa-"]
 givemenbastreams.com##+js(no-window-open-if)
 gizbot.com,filmibeat.com##div[id^="are-slot-"]
 gizchina.com##+js(adjust-setTimeout, ()=>e(, *, 0.001)
+gizchina.com##[id^="slot"]
 gizchina.com##p > a[rel="nofollow"][class="external"] > img
 gizchina.it##+js(set-constant, td_ad_background_click_link, undefined)
 gizchina.it##img[width="300"][height="600"]
@@ -19052,7 +19042,6 @@ gpfans.com##.advertise-panel
 gpfans.com##.leaderboardbg
 gplinks.co##+js(remove-attr, href, #ad-link-location[href])
 gplinks.co#@#.banner-728x90
-gpone.com##.dh250-mh600
 gptoday.net##.banner_adv-js
 gpucheck.com##+js(set-constant, myAdManager, {})
 gpudrops.com##+js(prevent-fetch, pagead2.googlesyndication.com)
@@ -19157,7 +19146,9 @@ gulfnews.com###nav-bar > div[class]:has(> div > div[id$="-filler-ad"])
 gulfnews.com##.-U-T1
 gulfnews.com##.L1aHm
 gulfnews.com##.SDEAy
+gulfnews.com##.rtH17
 gulfnews.com##.story-container > div:not(.story-wrapper):style(top: 0 !important;)
+gulfnews.com##.uUS3S
 gulfnews.com##div[class]:has(> div[class] > div[class] > div[id] > iframe[id^="google_ads"])
 gulfnews.com##div[id$="-ad"]
 gulfnews.com##div[id*="-ad-slot-"]
@@ -19230,7 +19221,6 @@ hadoantv.com##div[id^="gadsb"]
 haes.tech##+js(no-window-open-if)
 haho.moe##div[title="Click to Close the Ad"]:upward(1)
 hakanbaysal.com#@#div[id^="crt-"][style]
-halooglasi.com##.banner-list-item
 haloursynow.pl##.baner
 hamibook.com.tw##.custom-banners-cycle-slideshow
 handydecor.com.vn,techacode.com##+js(no-window-open-if, !/(megafly|megaurl)\.in/)
@@ -19547,6 +19537,7 @@ hiclipart.com##.list_ads:remove()
 hidden4fun.com##.b166
 hidden4fun.com,coursesity.com,ichacha.net,website.informer.com,mrexcel.com,blockadblock.com##.adsbygoogle:upward(1)
 hide.cx##+js(set-constant, HTMLAnchorElement.prototype.click, noopFunc)
+hide.cx##.min-h-\[670px\]._min-h-\[274px\]
 hideandseek.world##+js(set-constant, canRunAds, true)
 hidencloud.com##+js(abort-current-script, setTimeout, /\.offsetHeight\s*===\s*0|pagead2\.googlesyndication\.com/)
 hidencloud.com##+js(prevent-fetch, /adsboosters|pagead2\.googlesyndication\.com/)
@@ -20595,6 +20586,7 @@ jagonews24.com##div.text-center:has(> div[id^="div-gpt-ad-"])
 jagranjosh.com###TaboolaContainer
 jagranjosh.com##.Ad720x90
 jagranjosh.com##.AdCont
+jagranjosh.com##.BannerAds
 jagranjosh.com##[class*="_BodyAd_"]
 jalopnik.com##.under-art:has(> div.zergnet-widget)
 jamaicaobserver.com##+js(abort-current-script, $, window.open)
@@ -20992,7 +20984,6 @@ katmoviehd.*##+js(abort-current-script, document.createElement, /\/main\.js[\s\S
 katoikos.world,fcsnew.net,wemove-charity.org,hdplayersystem.live,okpeliz.com,jazbaat.in,cgtips.org,audiotools.blog,drivers.plus,gplastra.co,pcgameszone.com,trigonevo.com,sportshub.to,djqunjab.in,xerifetech.com,thepresetsroom.com,apkdelisi.net,ezaudiobookforsoul.com,qcscertification.com,plc4me.com,shortix.co,highkeyfinance.com,vietnoiket.com,blackwot.ru,asiaon.top,snlookup.com,filmisub.cc,javindo.eu.org,mixrootmods.com,kisahdunia.com,magicgameworld.com,gamedrive.org,apkdrill.com,daotranslate.com,techacode.com,sonixgvn.net,tuxnews.it,pinsystem.co.uk,blessedhornbill.com,filmefarsi.com,luciferdonghua.in,cctvwiki.com,7xm.xyz,jadukit.com,tech5s.co,emptycode.in,porninblack.com,tkbsen.in,teksnologi.com,shineads.in,tavernadequadrinhos.com.br,uiiumovie.*,plc247.com,thecustomrom.com,nulleb.com,step-tech.pl,kuponigo.com,gplastra.com,souq-design.com##+js(abort-on-stack-trace, document.getElementsByTagName, adsBlocked)
 katu.com##div[class*="AdWrapper"]
 katu.com##div[class^="RightRailPanelAd_"]
-katu.com##div[class^="TaboolaMore"]
 katu.com##div[class^="style_medTopAdsWrapper_"]
 katu.com,games.miamiherald.com,games.metro.us##div[class^="DisplayAd_"]
 katu.com,komonews.com##div[class*="_taboolaDeeperDive"]
@@ -21351,6 +21342,7 @@ leakshaven.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 leakslove.com##.footer-ad-all
 leakslove.com##a[href^="https://candyai.gg/"]
 learn-c.org,learn-cpp.org,learn-golang.org,learn-html.org,learn-js.org,learn-perl.org,learn-php.org,learncs.org,learnjavaonline.org,learnpython.org,learnrubyonline.org,learnscala.org,learnshell.org,learnsqlonline.org###google-ad-right > h4:contains(Sponsors)
+learn-c.org,learn-cpp.org,learn-golang.org,learn-html.org,learn-js.org,learn-perl.org,learn-php.org,learncs.org,learnjavaonline.org,learnpython.org,learnrubyonline.org,learnscala.org,learnshell.org,learnsqlonline.org###google-ad-right > h4:contains(Sponsors) + div > a
 learn.javascript.ru#@#img[width="240"][height="400"]
 learnweb.top##+js(no-xhr-if, /(showAds|ads?\.min)\.js/)
 lectortmoo.com,brocoflix.com,brocoflix.xyz##+js(abort-current-script, document.createElement, l.appendChild(s))
@@ -21734,6 +21726,7 @@ ltn.com.tw##.evt.e22
 ltn.com.tw##.ltn_ad
 ltn.com.tw##A[href*="draw.ltn.com.tw"]
 ltsoft.xyz#@#[href^="http://raboninco.com/"]
+lua.tools##main > a[target="_blank"]
 lubiehrubie.pl##.baner
 lubimyczytac.pl###top-sponsorship-banner:remove()
 lubimyczytac.pl##+js(abort-current-script, setProp, adsContainer)
@@ -22402,7 +22395,6 @@ meczyki.pl##.zabka-overlay:style(background: none !important;)
 meczyki.pl##:not(.onnetwork-banner) > .placeholder:not(.onnetwork-banner):style(height: 0 !important; min-height: 0 !important; visibility: hidden !important;)
 med66.com##.banner
 med66.com##.coach_pic
-medex.com.bd##.plane-body > div.row:has(> div.col-xs-12 > div.campaign-block)
 media.cms.markiza.sk##+js(google-ima)
 media.cms.markiza.sk##+js(no-setTimeout-if, banner_ad)
 media.cms.markiza.sk##+js(prevent-fetch, ads-twitter.com)
@@ -22609,6 +22601,7 @@ mindbodygreen.com##.sc-10p0iao-0
 mindgames.com##div[data-type="yad"]
 minecraft-heads.com##body [id^="ad-"]
 minecraft-heads.com#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
+minecraft-mp.com###topadspot
 minecraft.buzz##+js(abort-on-property-read, nitroAds)
 minecraftforum.net##.server-forum-after-comment-ad
 minecraftforum.net##.xt-placement
@@ -22824,7 +22817,6 @@ moneycontrol.com##.sponsor_ad_bg
 moneycontrol.com##div[id^="MC_"][style^="min-height:"]
 moneycontrol.com#@#iframe[width="100%"][height="120"]:not([src*="bandcamp.com"], [src*="player-widget.mixcloud.com"])
 moneycontrol.com,windowsreport.com##.hide-mobile
-moneycrashers.com##.sidebar-inner-wrap > .widget_block:has(> .mc-callout-slot)
 monitorulsv.ro##div[class^="add_"]
 monkeytype.com###bannerCenter
 mononews.gr##.header-banner
@@ -23138,6 +23130,7 @@ myseed.sbs,asd.ink,asd.pics,asd.homes##body > center > a[target="_blank"]
 myseed.sbs,asd.ink,asd.pics,asd.homes##body > div[id][style^="--rdata:"][style*="position: fixed; inset:"][style*="z-index:"]
 mysexgamer.com##+js(no-setTimeout-if, window.location.href = "/out.php")
 mysexgames.com##+js(set-constant, createCanvas, noopFunc)
+mysexgames.com##td:has(> table > tbody > tr > td > a[href^="click.php"])
 myshared.ru,slideplayer.biz,slideplayer.biz.tr,slideplayer.com,slideplayer.com.br,slideplayer.cz,slideplayer.dk,slideplayer.es,slideplayer.fi,slideplayer.fr,slideplayer.hu,slideplayer.in.th,slideplayer.info,slideplayer.it,slideplayer.nl,slideplayer.no,slideplayer.org,slideplayer.pl,slideplayer.se##+js(set-constant, service.show_after_load, noopFunc)
 myshorturls.blogspot.com##.adsbygoogle
 mystore.com#@#[href^="https://mystore.com/"] > img
@@ -23239,7 +23232,6 @@ natemat.pl##.art div[class*="-"]:has(> a[data-analytics-name][target="_blank"])
 natemat.pl##div[class^="adslot"]
 natemat.pl,aszdziennik.pl,innpoland.pl,mamadu.pl,dadhero.pl##+js(remove-class, belka-top--active|screening_wallpaper|adslot--tapeta, body[class])
 nathanmichaelphoto.com,torupload.com##+js(set-constant, loadads, noopFunc)
-nation.africa##.article-collection-teaser:has(.sponsored-label)
 nationalgeographic.com##.FrameBackgroundFull--grey:has(.ad-wrapper)
 nationalmemo.com,spectrum.ieee.org,theodysseyonline.com##div[class^="rblad-"]
 nationalpost.com#@#.adsizewrapper
@@ -23317,7 +23309,6 @@ netfapx.com##+js(abort-on-property-write, window.onload)
 netflav.com##.ads_video_overlay_iframe
 netflav.com##.video_iframe_overlay_absolute_background_container
 netflix.com##+js(json-prune, result.adverts)
-netflix.com##div[data-uia="pause-ad"]
 netmirror.center##+js(set-constant, llvpnLoaded, true)
 netmirror.plus##+js(set-constant, llvpnLoaded, true)
 netmovies.to##+js(remove-attr, onclick, #play)
@@ -23614,6 +23605,7 @@ notebookcheck.com###contenta
 notebookcheck.net###contenta
 notebookcheck.net##.nbc-r-float
 notmeter.com##.exitlag-badge
+notmeter.com##[class*="ad-rail"]
 notmeter.com##[class="exitlag-promotion"]
 notre-planete.info###abp1
 notube.cc##+js(no-window-open-if, notube.cc/p)
@@ -24121,7 +24113,6 @@ patents.justia.com##.jcard[style="min-height:280px; margin-bottom: 10px;"]
 patient.info##+js(json-prune, [].data.pageConfig.adAuctionConfigs, 0.data.pageConfig.id)
 patient.info##+js(json-prune-fetch-response, [].data.pageConfig.adAuctionConfigs, 0.data.pageConfig.id)
 paulandshark.com#@#div[data-banner-name]
-paycalculator.com.au##.jss546
 payskip.org##+js(abort-current-script, EventTarget.prototype.addEventListener, getComputedStyle)
 payskip.org##+js(abort-current-script, fetch, body.innerHTML)
 payskip.org##+js(no-window-open-if)
@@ -24751,6 +24742,7 @@ porndr.com##.we_are_sorry
 porndrake.com##+js(adjust-setTimeout, setTimeoutIds_, *, 0.001)
 porndrake.com##+js(no-setTimeout-if, loadExo)
 porndrake.com##+js(set-constant, vpUseContribAds, false)
+porndroids.com##.resumecard__banner
 porner.tv##.VideosList > .video-skeleton
 porner.tv,pornmonde.com##.sources
 pornflixhd.com##+js(set-constant, dtGonza.playeradstime, -1)
@@ -24895,9 +24887,11 @@ pornsos.com##.a-box
 pornstar-scenes.com###chatCamAjaxV0
 pornstars.tube,max.porn,pornhat.*,ok.porn,okxxx3.com,okxxx2.com,okxxx1.com,ok.xxx##body .top_spot:not(#style_important)
 porntb.com,starwank.com,pimpandhost.com,my18pussy.com,18pussy.porn,thisvid.com,pornhills.com,gifhq.com,nudeclap.com,hentaila.com,fapality.com,720video.me,javbuz.com,watchpornx.com,xxxparodyhd.net,pornhat.com,hot-sex-tube.com,teen-tube-20.com,javteentube.com,asian-teen-sex.com,gottanut.com,pornkino.cc,watchpornfree.info,xxxmoviestream.xyz,mangoporn.co,ecoimages.xyz,tmohentai.com,tbib.org,dailyimages.xyz,159i.com,xopenload.me,tubsexer.com,blameless.work,streamporn.pw,stileproject.com,watchpornfree.ws,noodlemagazine.com,pandamovies.pw,sensualgirls.org##+js(abort-current-script, document.dispatchEvent, /getexoloader/)
+porntop.com###offerbtn
 porntop.com##.primary--link
 porntop.com##.related-videos > h4:contains(Advertisement)
 porntop.com##.text > a[rel="nofollow"]
+porntop.com##.video-header
 porntrex.*##li[class] > a[target="_blank"][rel]
 porntrex.com###exclusive-link
 porntrex.com###index-link
@@ -25558,6 +25552,7 @@ revimedia.com#@#a[href*=".revimedia.com/"]
 revolve.com##.site-footer__promo-container
 revolver.news##.af-slim-promo
 rexxx.com##.banner_cont
+rexxx.com##.bottom_banners
 rez.jbnews.it.com##+js(addEventListener-defuser, load, location.reload)
 rf4-stat.ru##+js(set-constant, detectAdBlock, noopFunc)
 ria.ru##.antiblock
@@ -25791,7 +25786,6 @@ sammobile.com###snack-ad-cont
 sammobile.com###snack-top
 sammobile.com###snack-vod
 sammobile.com##.desktop-leaderboard-ad-wrapper
-sammobile.com##.g-59
 sammobile.com##.news-for-you-wrapper
 samnytt.se#@#div[class=""], a, .sticky > div[style="display:grid"], .post-content > div.mx-auto:contains(/annons/i)
 sampledrive.org##+js(noeval-if, pagead2.googlesyndication.com)
@@ -25889,6 +25883,7 @@ scanner.thetimetube.com##+js(set-constant, gadb, false)
 scarymommy.com#@#.sponsor_image
 scat.gold##+js(set-constant, adsbygoogle, true)
 schaken-mods.com##+js(no-setTimeout-if, adblockdetector_)
+schaken-mods.com##center > div[class$="ipsPadding"][id]
 sciaga.pl##+js(no-window-open-if, /doubleclick\.net|gemius\.pl/)
 science.org##body .adplaceholder
 sciencealert.com###Purch_D_R_0_1
@@ -26055,6 +26050,7 @@ sextu.com##+js(abort-current-script, ACtMan)
 sextvx.com##+js(no-setTimeout-if, window.location.href=link)
 sextvx.com##.fluid_html_on_pause
 sexu.*##.player-block__line
+sexu.*##.player__line
 sexu.*##.player__side.player-related
 sexu.com##.content__body .info
 sexu.site##.info
@@ -26448,7 +26444,6 @@ sm.cn###index_banner
 sm.cn###index_hot_news
 sm.cn##.ad-wolong-container
 sm.cn##.oab-ball-wrap
-smailpro.com##div[data-partner="accszone"]
 smailpro.com##label[for="hideip"]
 smailpro.com,dash.infinityfree.com,omg.blog,uxwing.com,fontesk.com,iplocation.net,pureinfotech.com,insurance-space.xyz,igeeksblog.com##div[id^="bsa-zone_"]
 smaker.pl##.advert--container
@@ -26980,6 +26975,7 @@ starwank.com,faptor.com##.zpot-horizontal-img
 starwarsaddicted.it##+js(set-constant, advanced_ads_check_adblocker, noopFunc)
 starwarsaddicted.it,wuyong.fun,26g.me,myqqjd.com,poapan.xyz,javboys.com,idevicecentral.com,fcportables.com,codehelppro.com##+js(abort-on-property-read, reqServers)
 starzplay.com,tvnz.co.nz##+js(xml-prune, xpath(//*[name()="Period"][.//*[name()="BaseURL" and contains(text()\,"https:")]]), , .mpd)
+statesman.com##article > div:has(> div:first-child + div[data-block-type="ad"]:last-child)
 statesman.com##div.package:has(> div.s > div[data-block-type="ad"])
 station-drivers.com##.container-sidebar-left > div.card > div.card-body > div.bannergroup:upward(2)
 station-drivers.com#@#iframe[width="600"][height="90"]
@@ -27630,7 +27626,6 @@ thefappening.wiki,naughtyblog.org##div[class^="promo-"]
 thefappeningblog.com##.cl-exl
 thefappeningblog.com##.wbar
 thefastlaneforum.com##+js(abort-current-script, $, !document.getElementById(btoa)
-thefederal.com##.level_1_ad_1
 thefreedictionary.com##div[id^="Content_CA_AD"]
 thegatewaypundit.com###enhancedtextwidget-30
 thegatewaypundit.com##+js(abort-current-script, document.createElement, adsbygoogle)
@@ -28250,12 +28245,14 @@ transfermarkt.co.uk,transfermarkt.com##.werbung-skyscraper-container
 transfermarkt.com###home-rectangle-newsticker
 transfery.info##.advertisement
 transinfo.pl##+js(no-setTimeout-if, /adblockFunc|hasChildNodes\(\)/)
+transjizz.com,pornbaker.com,lesbosland.com,xfemaledom.com###after-boxes-ver2
 transjizz.com,pornbaker.com,lesbosland.com,xfemaledom.com###native-boxes-2-ver2
 transparencyreport.google.com#@#.ad-icon
 transtube.tv##+js(abort-on-property-write, __spotSettings)
 transtube.tv##.a-label
 transtxxx.com##+js(json-prune, video.channel)
 transtxxx.com,gaytxxx.com##.content > div[class]:has(> span.da-title)
+transtxxx.com,shemalez.*,gaytxxx.com,thegay.com,thegay.tube,hdzog.com,vjav.*,hotmovs.*,privatehomeclips.com,txxxporn.tube,txxx.*##div[style="display:flex !important"] > div
 transtxxx.com,txxxporn.tube,txxx.*##div[class^="video-conten"] > div:has(> div > a[href="/signin/"])
 trashreality.com##.zblurb > .table
 travelermaster.com##.__trm__adv-block
@@ -28586,7 +28583,6 @@ u-s-news.com##+js(set-constant, ulp_noadb, true)
 u-stream.me##.video
 u-stream.me##.videoSF
 u.co.uk##+js(prevent-fetch, v.fwmrm.net)
-u.today##.ctyptopcompare__widget
 u18chan.com##div[class^="ad_banner"]
 ua-voyeur.org#@#.adsbar
 ubereats.com##.dw.ec
@@ -28785,6 +28781,7 @@ uquiz.com##.side_bar
 ur.ly#@##bottomad
 urbandictionary.com###ud-root > div[class*="print:hidden"]:has(> .justify-center > div[class*="leaderboard:"])
 urbandictionary.com##.mug-ad
+urbanize.city##.block-urbanize-ad-slot
 urbanmilwaukee.com##+js(set-constant, canRunAds, true)
 urbanmilwaukee.com##+js(set-cookie, takeover-ad, 1)
 urdupoint.com##div[id^="gpt-"][id$="-banner-wrap"]
@@ -29283,6 +29280,7 @@ walmart.*##[data-testid="carousel-ad"]
 walmart.*##div > div[io-id]:contains(Sponsored)
 walmart.*##div[class="mv3 ml3 mv4-xl mh0-xl"][data-testid="sp-item"]
 walmart.*##div[data-testid="sp-item"]
+walmart.*##div[data-testid="sp-search-middle"]
 walmart.*##div[data-testid="tile-take-over"]:has(#sponsored-label)
 walmart.*##div[data-testid^="sba-container"]
 walmart.*##div[id*="SponsoredProductCarousel"]
@@ -29531,7 +29529,6 @@ whatnext.pl,whatsnext.pl##.widgets-skin-4
 whatnext.pl,whatsnext.pl##.wnbad
 whatnext.pl,whatsnext.pl##div[style^="min-height:"][style*="background-color: #"][style*="margin-bottom:"]
 whatsafterthemovie.com##+js(prevent-fetch, pagead2.googlesyndication.com)
-whatsgabycooking.com##.manual-adthrive-sidebar
 whatsmydns.net##div[class*="md\:w-\[728px\] md\:min-h-\[90px\]"]
 whattoexpect.com##.fast-ads
 whattomine.com###coinzilla_popup_wrapper
@@ -29759,6 +29756,7 @@ wsj.com##div[class^="css-"] > div[data-layout-type="weekend-reads"] + div[class*
 wsj.com##div[data-testid="ad-container"]
 wsj.com##div[type="wtrn_cxense"] > div[class*="-ArticlesContainer"] > div[class^="css-"]:has(> div[data-testid="ad-container"]:only-child)
 wsj.com##main > div[class*=" "] > div[class*=" "] > div[class*=" "]:has(> hr:first-child + .dianomi_context:last-child)
+wsj.com##main > div[class^="css-"][role="region"][aria-live] + div[class^="css-"] div[class^="css-"]:has(> div[id^="wrapper-AD"])
 wsj.com#@##footer-ads
 wsj.com,edition.cnn.com##+js(set-constant, apstag, undefined)
 wss://www.*.xyz/ws^$3p
@@ -29780,6 +29778,7 @@ wurst-client.tk#@#.adsbygoogle
 wuxiaworld.com##+js(set-constant, CHAPTER.adwallTag, '')
 wwe.com##.l-hybrid-col-frame_rail-wrap
 wweek.com##body:style(margin-top: 0 !important;)
+wwltv.com##div[data-module="ad"]
 www-pocket--lint-com.cdn.ampproject.org##.content > div.block-inline
 www-y2mate.com##+js(no-window-open-if)
 www.163.com##.float-bar
@@ -30821,7 +30820,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||0d64b8eaa5.com^
 ||0dc4e2d682.com^
 ||0ddf.pandasuite.io^
-||0e15eece90.8f6bd5c700.com^
 ||0eab70c429.a567dda4c2.com^
 ||0ec9b6f69b.com^
 ||0emm.com^$third-party
@@ -30878,7 +30876,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||1113dage2022.xyz^
 ||1116yitiao2022.xyz^
 ||1117liangtiao2022.xyz^
-||111nru7.khmyiz1v6pwj6h3.cyou^
 ||113.105.248.169^
 ||1136838699.b-cdn.net^
 ||115img.com/static/115tj.js
@@ -31052,7 +31049,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||1nfltpsbk.de^
 ||1ns1rosb.de^
 ||1osb.com^
-||1p1.o5wmnigm3u5jr9o93.cfd^
 ||1pel.com^$third-party
 ||1pop.online^
 ||1ps6e7sort397gy9.edge46.testandtarget.omniture.com^
@@ -31133,6 +31129,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||2431.vainews.cn^
 ||2449march2024.com^
 ||2463april2024.com^
+||2465april2024.com^
 ||2467april2024.com^
 ||2469april2024.com^
 ||247-inc.com^$third-party
@@ -31141,6 +31138,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||2479april2024.com^
 ||247ilabs.com^$third-party
 ||2481april2024.com^
+||2483may2024.com^
 ||2485may2024.com^
 ||2489may2024.com^
 ||2491may2024.com^
@@ -31165,7 +31163,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||2540166.chalknation.com^
 ||254a.com^
 ||257298.a.siteapps.com/257298.js$script,domain=listamais.com.br
-||2588a5b922.com^
 ||25ix8gm8ien.sandbox.panprices.com^
 ||25k34jwo5fpc6mw5731.rest^
 ||26e8841da4.com^
@@ -31215,6 +31212,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||2gnc.com^
 ||2h4els889.com^
 ||2hmqmu59nulbhhxutpl4ty9.cfd^
+||2i30i8h6i.de^
 ||2iiyrxk0.com^
 ||2j3z.p6jz26hyq9m6wr466w4961.cfd^
 ||2jse6.icu^
@@ -31267,6 +31265,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||3.pcc52knc4pbtfl8kj8zb9z8hhyck8l9nz57.cyou^
 ||306068c782.com^
 ||30koqnlks.de^
+||3110299367.com^
 ||3158.cn/min/webim.
 ||3158.cn/static/js/fixbtm/
 ||3158.cn^*_analyser.
@@ -31330,7 +31329,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||3962414.notify6.com^
 ||3969qjl6jq3m5finrip.cfd^
 ||3988408442896783715.theacademyforconsciousleadership.com^
-||39e6p9p7.de^
 ||39mydp.xyz^
 ||39nru3tz3vn4m9e.rest^
 ||3ac052f536.c7ea335d53.com^
@@ -31352,7 +31350,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||3ie0h3b.com^
 ||3j0pw4ed7uac-a.akamaihd.net^
 ||3jbexoee2j874ghlm76nme2vg.cfd^
-||3jblnco9yj181.l855he4291rkrngfp63ul.cfd^
 ||3jia5.com^$third-party
 ||3l0zszdzjhpw.www.comicleaks.com^
 ||3lift.com^
@@ -31440,7 +31437,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||4b.oktium.com^
 ||4b12636513.603d83d07d.com^
 ||4co7mbsb.de^
-||4cu8mvjzlke744y45ltq5.cfd^
 ||4d0m.cn^
 ||4dex.io^
 ||4dsply.com^$3p
@@ -31453,7 +31449,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||4f7xvz4y3kqe6y599.cfd^
 ||4fc2d0c0e2.abb030d6a7.com^
 ||4g0b1inr.de^
-||4gay.fans/wp-content/themes/4gay/img/ad
 ||4gtv.tv/js/ga_
 ||4hds.com/js/camstats.js
 ||4hjctuiy3p9zjb8bz.rest^
@@ -31542,7 +31537,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||5363316.trackerinfo.southbeachdiet.com^
 ||53kf.com^$third-party
 ||53uyovotlhyqmlz9.cfd^
-||53y58p9v68otrl.cfd^
 ||54askjdklm.xyz^
 ||54dbg.xyz^
 ||54eqb1xnixcyzjz.rest^
@@ -31567,7 +31561,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||590578zugbr8.com^
 ||591.com.tw/stats/
 ||5944a79615.62f439dde7.com^
-||59648946b4.e108806a77.com^
 ||598e2bfd2c.f547a264bd.com^
 ||59f692e02d.a929b2a873.com^
 ||59gt.cn^
@@ -31610,7 +31603,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||5o9t.ihnzjlh8umje164m33he2f.cyou^
 ||5p2ie.tk9n49lolbtu1hlp7wgxz.cfd^
 ||5rck1et31ojpne6v572tue4i86j8k964g.rest^
-||5sqk8p2v.xyz^
 ||5toft8or7on8tt.com^
 ||5uwl9r5yhixu.1nhe7v14t7ovqgr.cfd^
 ||5uxmusq.cn^
@@ -31822,7 +31814,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||7qo2met.com^
 ||7r.7zew4rv5fvpp4f.cfd^
 ||7r227ut.cn^
-||7soyhrnb.xyz^
 ||7tuixtbtwbrfu993reph.cfd^
 ||7ut9n4f4ugecpyk1.rest^
 ||7vr3bofht26wifq9yq45n1my6x.rest^
@@ -31831,7 +31822,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||7x5.fr^$third-party
 ||7xc5wfiyp92v65fy4.cfd^
 ||7xixi.site^
-||7yr3.n9tihlxc2p12zc.cfd^
 ||7zew4rv5fvpp4f.cfd^
 ||8.ci6e45w3ufnmuhjyxigh.cfd^
 ||80000hours.org^$removeparam=int_campaign
@@ -31929,6 +31919,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||9786.pandasuite.io^
 ||97kpz.com/js/bbk/g.js
 ||97kxqulue12uugxw.l4wppeonepuxnu5epui3.cfd^
+||97zmyr4u3xrc4gfygo17.rest^
 ||9838ea58d1.6f88b0fec7.com^
 ||9857064.hello.spriggy.com.au^
 ||9857064.notice.spriggy.com.au^
@@ -33723,7 +33714,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||a37697.actonservice.com^
 ||a37929.actonservice.com^
 ||a37941.actonservice.com^
-||a37b06deb0.c48c793934.com^
 ||a38028.actonservice.com^
 ||a38031.actonservice.com^
 ||a38137.actonservice.com^
@@ -35962,6 +35952,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||aas.mclaren.com^
 ||aas.neom.com^
 ||aas.visitsaudi.com^
+||aasnkfljjmfat.space^
 ||aassplcyrapsm.space^
 ||aaucna.casasbahia.com.br^
 ||aawdlvr.com^
@@ -36011,7 +36002,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||abcd.coderays.com^
 ||abclegal.actonservice.com^
 ||abcompteur.com^$third-party
-||abdeurqce.com^
 ||abdluv.xyz^
 ||abdpac.williamsshoes.com.au^
 ||abdrjm.eurostarshotels.de^
@@ -36027,7 +36017,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||abethow.com^
 ||abettorburgus.com^
 ||abgghj.moustakastoys.gr^
-||abgixxupwhfnem.com^
 ||abh.jp^
 ||abiddencatena.com^
 ||abiencerheas.com^
@@ -36240,6 +36229,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||abricoreflown.com^
 ||abritel.fr/tagging-client
 ||abrnfctkn.xyz^
+||abruptlydummy.com^
 ||abs.proxistore.com^
 ||abscloud.org^
 ||absinfo.eagle.org^
@@ -36776,6 +36766,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||adbtwyxl96.fun^
 ||adbuck.cc^$third-party
 ||adbuddiz.com^
+||adbull.com^
 ||adbutler-fermion.com^
 ||adbutler.com^
 ||adbxhyatldpei.website^
@@ -37359,6 +37350,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||adsame.com^
 ||adsave.co^$third-party
 ||adsbetnet.com^
+||adsbookie.com^$3p
 ||adsboosters.xyz^
 ||adsbtrk.com^
 ||adsbuddy.net^
@@ -37729,6 +37721,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||aexhyo.pilatos.com^
 ||aexxgjqduqwjq.online^
 ||aeyvhrfwpcbaj.site^
+||aeyzoajydvqtn.online^
 ||af-z.jp^$third-party
 ||af.eficads.com^
 ||af.gmobile.biz^
@@ -37891,7 +37884,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||agalenapassen.com^
 ||agamoidastarthouses.cyou^
 ||agapedulcets.com^
-||agapetirillock.rest^
 ||agarburd.com^
 ||agata88.com^$removeparam=source
 ||agatebrook.info^
@@ -37910,7 +37902,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||agcs-knowledge.allianz.com^
 ||agdewasmnjktfrdewqjgdser.top^
 ||agebhzvclllhry.com^
-||agedablate.cyou^
 ||agency2.ru^
 ||agency360.io^$third-party
 ||agentanalytics.com^$third-party
@@ -37983,6 +37974,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ahaurgoo.net^
 ||ahbyjm.fiever.com.br^
 ||aheadpains.com^
+||ahezwoqeyfvhb.online^
 ||ahfadj.aoki-style.com^
 ||ahfqiraq.in^
 ||ahfwpapuwfaf.in^
@@ -38043,6 +38035,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||aigeneratedhoes.com^
 ||aiharsoreersu.net^
 ||aiieer.mangnut2.com^
+||aiiiflwidyodw.online^
 ||aikhra.londonclub.sk^
 ||aikrir.lcwaikiki.com^
 ||ailehui9149.com^
@@ -38294,7 +38287,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||alemu4s.com^
 ||alenchavel.com^
 ||alenty.com^$third-party
-||aleppoaswoonends.cyou^
 ||alereinc.actonservice.com^
 ||aleroninc.actonservice.com^
 ||alertcitrus.com^
@@ -38461,7 +38453,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||almemardemurer.com^
 ||almightypush.com^
 ||almonerlivor.com^
-||almosesnick.com^
 ||almostextrudingmanhood.com^
 ||almsjawhdtdel.space^
 ||almsmencatclawbindery.cyou^
@@ -38498,6 +38489,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||altabold1.com^$third-party
 ||altalex.wolterskluwer.com^
 ||altastat.com^$third-party
+||altcoin.care^
 ||altema-log.com^
 ||alterassumeaggravate.com^
 ||alternativecpmgate.com^
@@ -38518,7 +38510,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||alumelaxeman.com^
 ||aluminumoutageprovince.com^
 ||alumni.qualfon.com^
-||alvelospulpous.com^
 ||alvenda.com^$third-party
 ||alwayscare.starmountlife.com^
 ||alwayscarebenefits.actonservice.com^
@@ -38546,7 +38537,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||amaerodactylon.com^
 ||amahami.net.anwalt.de^
 ||amalto.actonservice.com^
-||amandejinchao.cfd^
 ||amandi.openapp.link^
 ||amantechewie.com^
 ||amarfa.ir^$third-party
@@ -38555,6 +38545,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||amazersjaunted.cyou^
 ||amazingarch.org^
 ||amazingaster.com^
+||amazingbeam.biz^
 ||amazingcounters.com^$third-party
 ||amazingfork.com^
 ||amazingmeaning.com^
@@ -39555,7 +39546,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||anametrix.com^$third-party
 ||anametrix.net^$third-party
 ||anamuel-careslie.com^
-||anantercarpi.cyou^
 ||anapirate.com^
 ||anapp.adobe.com^
 ||anarchocavebefog.cyou^
@@ -39586,7 +39576,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||andyhoppe.com/count/
 ||andyhoppe.com^$third-party
 ||anedvzkjfgrw.com^
-||anemiachoky.com^
 ||anemicpitierabohm.cfd^
 ||anemonytahua.com^
 ||anesthesiaos.actonservice.com^
@@ -39658,7 +39647,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ans.yesnetwork.com^
 ||ansuksar.com^
 ||answerbook.com^$third-party
-||answergoners.click^
 ||answers.teradata.ch^
 ||answers.teradata.co.uk^
 ||answers.teradata.com.cn^
@@ -39694,6 +39682,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||antibot.me^
 ||antibot.wildberries.ru^
 ||antico.openapp.link^
+||anticorpenaea.cyou^
 ||antillephone.com^$third-party
 ||antiquerelation.com^
 ||antiquesbid.com^
@@ -40004,7 +39993,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||apidata.info^
 ||apigw.scmp.com/metrics/monitoring
 ||apigw.scmp.com/pwa-v2-unleash-proxy/proxy/client/metrics
-||apilinagglespuddy.cfd^
 ||apilog-web.acfun.cn^
 ||apis.4bn.xyz^
 ||apis.roblox.com/beacon-api/v1/measurements
@@ -41072,6 +41060,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||apsislead.com^$third-party
 ||apssdc.epoise.com^
 ||apssdctest.epoise.com^
+||aptalsplodge.click^
 ||aptare.actonservice.com^
 ||aptimesi.cmsfly.com^
 ||aptnessctr.com^
@@ -41259,7 +41248,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||army.delivery^
 ||aromatacolage.cyou^
 ||aroundcommoditysway.com^
-||arouseunended.rest^
 ||arpfexlldwxpm.site^
 ||arpg2.com^
 ||arphzc.woodica.pl^
@@ -41315,6 +41303,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||as.computerbild.de^
 ||as.ebacdn.com^
 ||as.ebaloader.com^
+||as.ebalovo.adult^
 ||as.fitbook.de^
 ||as.hobby.porn^
 ||as.lencdn.com^
@@ -41463,6 +41452,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||asrop.xyz^
 ||assavrcu.de^
 ||assaystrystedcork.cfd^
+||asselfnudniks.cyou^
 ||assembleservers.com^
 ||assemblyexchange.com^
 ||assemblymag.com/4f8s/
@@ -41484,6 +41474,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||assets.eafit.edu.co^
 ||assets.engoo-static.com/tracking.js
 ||assets.estudioseconomicos.co^
+||assets.fanpage.it/ciaoprebid-js/*/adstack/sdk/doPrebid.js
 ||assets.garron.blog^
 ||assets.garron.me^
 ||assets.genius.com/javascripts/compiled/ads-*.js
@@ -41573,6 +41564,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||asycxtz.cn^
 ||async-px-eu.dynamicyield.com^
 ||async-px.dynamicyield.com^
+||aszxvpavyvvpl.website^
 ||at*.doubanio.com^
 ||at-cddc.actu-juridique.fr^
 ||at-cdn.swisscom.ch^
@@ -41691,13 +41683,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||attr-shift.dotabuff.com^
 ||attracta.com^$third-party
 ||attractivecutier9t3.com^
-||attributedconcernedamendable.com^
 ||attributedrelease.com^
 ||attributionapp.com^$third-party
 ||attributiontrackingga.googlecode.com^
 ||atumanera.burgerking.com.mx^
 ||atwainmisledsepiola.cfd^
-||atwainparsee.com^
 ||atwitchtalisay.com^
 ||atwkcgcygfmoo.website^
 ||atwola.com^
@@ -41966,7 +41956,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||awinksercial.cfd^
 ||awiudbyqbpo.com^
 ||awklir.0506mall.com^
-||awlatdaxts.in^
 ||awlfrbjccf.com^
 ||awltovhc.com^
 ||awmbed.com^
@@ -41996,6 +41985,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||awswaf.com^*/telemetry
 ||awuapj.landwatch.com^
 ||awuaqmtkvmoiu.website^
+||awvqeocwmrzvb.site^
 ||awweaxylfdhcv.website^
 ||awwlihjur.in^
 ||awympsijsqtew.website^
@@ -42343,6 +42333,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||b4vpt68r8pzk3rhvvix7z.rest^
 ||b536mpmxoqxa.www.themoneytizer.com^
 ||b53yxr.oph1y9nvizeucbw.cfd^
+||b58ncoa1c07f.com^
 ||b59.xyz^
 ||b5j6itccyluq.nofluffjobs.com^
 ||b5media.com/bbpixel.php
@@ -42484,8 +42475,8 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||baiyishaonian.cn^
 ||bajielm.com^
 ||bakercommunications.actonservice.com^
+||bakervidenda.com^
 ||bakteso.ru^
-||bakupost.az/banner
 ||balancedaura.org^
 ||balancedgalaxy.com^
 ||balancedpasta.info^
@@ -42608,6 +42599,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bastedwanionyeasty.cyou^
 ||bastidetath.com^
 ||basuey.toyscenter.it^
+||baszzpnskdtvj.site^
 ||bat.bing.com^
 ||bat.bing.net^
 ||bat.maydream.com^
@@ -42675,7 +42667,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bbwqcs.vidaxl.ee^
 ||bbyqrubxbzdxq.site^
 ||bbzofqdgpfakr.site^
-||bbzrxeyrdsvtn.com^
 ||bc.coupons.com^
 ||bc.geocities.
 ||bc.marfeelcache.com^
@@ -42703,6 +42694,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bcfeat2.com^
 ||bcfgwi.skidxb.com^
 ||bcfhva.tradingpost.com.au^
+||bcghtafxtlrdu.website^
 ||bcglkfu.cn^
 ||bcgqtky.com^
 ||bch8.destinia.co^
@@ -42867,7 +42859,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||beduncestrakesbirths.cfd^
 ||bee.tc.easebar.com^
 ||beedomebons.cfd^
-||beefinbagoong.qpon^
 ||beeg.com/gtg/
 ||beehiiv.com/nectar_analytics
 ||beehiiv.com/page_view
@@ -42906,7 +42897,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bekannt-im-web.de^$third-party
 ||bekco.xyz^
 ||bekkowakenspantoon.cyou^
-||beknowngluerszymoses.cfd^
 ||belabortechousyappers.cyou^
 ||belashjubiles.com^
 ||belatedexternal.com^
@@ -43013,6 +43003,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bestcontentcost.top^$3p
 ||bestcontentfood.top^
 ||bestcontentindustry.top^
+||bestcontentproject.top^
 ||bestcontentprovider.top^
 ||bestcontentsite.top^
 ||bestcontenttrade.top^
@@ -43198,6 +43189,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||biancheng.net/templets/new/images/index_pc/fudaoban_
 ||biaofopdakxok.space^
 ||biasesniggershate.cyou^
+||biberonsirebuba.cfd^
 ||biberukalap.com^
 ||bibglj.timberland.fr^
 ||biblehub.com/botmenu
@@ -43264,7 +43256,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bigfishgames.com^$removeparam=npi
 ||bigfishgames.com^$removeparam=pc
 ||biggedmodify.com^
-||biggjjvxbgvjb.online^
 ||biggylabs.com.br/track-api/v2/track/site?
 ||bigheartedregular.com^
 ||bightedbawke.cfd^
@@ -43365,7 +43356,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bipedizumi.cfd^
 ||bipljynseqlc.com^
 ||biqytuzhmxprl.website^
-||bircherlycium.click^
 ||birdedtassely.cyou^
 ||birdpriceall.com^
 ||birdsend.co/assets/static/js/pixel/
@@ -43406,7 +43396,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bitstarz.com^$3p
 ||bittenjuxtaposition.com^
 ||bitter-committee.pro^
-||bittiersuspect.com^
 ||bitumennat.com^
 ||bitwarden.com/plsbl/
 ||bivjrmontwzny.space^
@@ -43446,6 +43435,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bjkedv*.xyz^
 ||bjkfnkedcmxuh.com^
 ||bjmantis.net^
+||bjmzywkmxxwq.com^
 ||bjnhcjgqwxaph.website^
 ||bjocvaztlqqep.website^
 ||bjpsuk.fray-id.com^
@@ -43513,6 +43503,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||blau-subdomain.b.information.blau.de^
 ||blava.viessmann.sk^
 ||blavity.black.news^
+||blazesstearic.com^
 ||blazingcdn.link^
 ||blazingserver.net^
 ||blcbkpoofubib.website^
@@ -43531,6 +43522,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||blend.com/event/
 ||blendedbird.com^
 ||blendorbowlin.com^
+||bleoaether.cfd^
 ||blessesunwary.com^
 ||blestgestaeclicky.cyou^
 ||bleumzr.icu^
@@ -43894,6 +43886,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||boothmythevergreen.com^
 ||bootidpostals.com^
 ||bootieslap.rest^
+||bootlegmisseemjinjili.cfd^
 ||bootstraplugin.com^
 ||bootstron.com^
 ||boowithout.com^
@@ -43907,13 +43900,13 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||boredpanda.com^$removeparam=h
 ||boroka.org^
 ||boroscote.cyou^
-||boroughselects.cfd^
 ||borrowhourglass.com^
 ||borzjournal.ru^
 ||boshbokdojos.cfd^
 ||boshishuwu.com/js/middlestyle.js
 ||boshishuwu.com/js/zhuanhua.js
 ||boskhelper.cfd^
+||bosptjgnwlxxj.online^
 ||boss.openapp.link^
 ||bosspush.com^$third-party
 ||bostonscally.com/api/collect
@@ -43971,7 +43964,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||boxwcr.icu^
 ||boxxxrqonymvd.online^
 ||boxypluckunrelated.com^
-||boyangservedketting.cfd^
 ||boyfriend.tv/api/*^advertiserName=
 ||boyfriendtv.com/ads/
 ||boyfriendtv.com/bftv/b/
@@ -44054,6 +44046,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bractivacar.eccocar.com^
 ||braddumacar.eccocar.com^
 ||bragerserrano.cyou^
+||brahmankeckle.click^
 ||brahmsswarm.cfd^
 ||brahroahxht.in^
 ||braidpizzazz.rest^
@@ -44285,6 +44278,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||briefing.actonservice.com^
 ||brigadedelegatesandbox.com^
 ||briggie.org^
+||brighidsignet.com^
 ||brightadnetwork.com^
 ||brightanimal.me^
 ||brightborder.me^
@@ -44503,6 +44497,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bubblybook.mobi^
 ||bubblygalaxy.com^
 ||bubblygrain.biz^
+||bubblymouse.com^
 ||bubblynest.biz^
 ||bubblynest.info^
 ||bubblynest.mobi^
@@ -44736,6 +44731,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bxmkvqftjfvvs.website^
 ||bxpway.org/player/jw8/vast.js
 ||bxsamqzllnjvx.website^
+||bxsycyrabfomf.site^
 ||bxtag.com^
 ||bxtoyknastffw.site^
 ||bxugnxlnahvsl.site^
@@ -44808,6 +44804,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||bzwxawidpqndx.site^
 ||bzxvtj.xyz^
 ||bzyjisbtalp.in^
+||bzzsfbdwmucyv.space^
 ||c-c-l.actonservice.com^
 ||c-cmoa.akamaized.net/sol/c/js/common/gtm_ga_user_update.js
 ||c-ctrip.com/ResUnionOnline/R3/float/floating_normal.min.js
@@ -44939,7 +44936,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cabnnr.com^
 ||caboucalamda.com^
 ||cabrieunhelms.com^
-||cacambogwaytruckie.cyou^
 ||cache.myth.dev^
 ||cache.splashandroll.com/handler.js?pub=
 ||cache2.delvenetworks.com^
@@ -45039,10 +45035,8 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||calyxtissued.click^
 ||camagess.carte-gr.total.fr^
 ||camansiborane.cyou^
-||camascorvus.cyou^
 ||cambogedriblet.com^
 ||camel.headfarming.com^
-||camelusapophis.cyou^
 ||camelwaterfall.com^
 ||camep.xyz^
 ||cameralunstripcoated.cfd^
@@ -45321,7 +45315,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||carwheelcn.com^
 ||carzergeezuma.space^
 ||casalemedia.com^
-||casalpieing.cyou^
 ||casato.org^
 ||casaviacerous.com^
 ||cascadion.thermo.com^
@@ -45837,7 +45830,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ceoofvvjt.com^
 ||ceowyn.eseltree.com^
 ||cepurmcevzy.com^
-||ceragoicing.cyou^
 ||cercisteedmastage.cfd^
 ||cerineas.com^
 ||cerionnano.actonservice.com^
@@ -46047,7 +46039,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cheerfulbubble.org^
 ||cheerfulcanoe.com^
 ||cheerfulridge.com^
-||cheerysad.pro^
 ||cheese.guac.live^
 ||cheeseoverlordsaline.com^
 ||cheesydrinks.com^
@@ -46106,7 +46097,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||chilleddisplat.rest^
 ||chilledenwrapt.cyou^
 ||chiluyingxiao.com^
-||chimerawitney.cfd^
 ||chimneycowyardanoints.cfd^
 ||china.cn/js/common/daniel_pop/
 ||china.com/images/milapp
@@ -46117,7 +46107,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||chinaacc.com/upload/*_mjy_
 ||chinachooses.com^
 ||chinacloudsites.cn/api/promotion?
-||chinagadgetsreviews.com/wp-content/themes/cgr-cups/assets/ads.js
 ||chinalawedu.com/js/weixin/weixin.js
 ||chinalawedu.com/js/zxkf.js
 ||chinanews.com/fileftp/2016/06/2016-06-13/U194P4T47D35171F967DT20160613093733.jpg
@@ -46360,7 +46349,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||clarium.global.ssl.fastly.net^
 ||clarium.io^$third-party
 ||clarivoy.com^$third-party
-||clarreknurry.cyou^
 ||claruscommerce.actonservice.com^
 ||claspedstabber.com^
 ||classdojo.com/logs/
@@ -46554,6 +46542,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||clickbooth.com^
 ||clickboothlnk.com^
 ||clickbrainiacs.com^$third-party
+||clickcash.com^
 ||clickcease.com^$third-party
 ||clickclick.net^$third-party
 ||clickco.net^
@@ -46636,7 +46625,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||clickwinks.com^
 ||clickwork7secure.com^
 ||clickx.io^$third-party
-||clickxchange.com^
 ||clickyab.com^$third-party
 ||clickzs.com^$third-party
 ||clickzzs.nl^$third-party
@@ -46669,7 +46657,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||clipkit.de/metrics?
 ||clipperroutesevere.com^
 ||clipsyndicate.com/cs_api/cliplog?
-||cliptcluckspizz.cyou^
 ||clipzrzbnawew.com^
 ||cliquelead.com^
 ||cliquemottoviscosity.com^
@@ -46737,7 +46724,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cloabdat.cyou^
 ||clobberprocurertightwad.com^
 ||clocksleucic.com^
-||clocksuch.com^
 ||clockwiseleaderfilament.com^
 ||clohzp.hifi.lu^
 ||clombkerchoodhootis.cyou^
@@ -46887,7 +46873,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||clvrnlsxiazkp.site^
 ||clw99.mobi^
 ||clyexf.decathlon.ie^
-||clypeibogyism.com^
 ||clysterpisote.click^
 ||cm-exchange.toast.com^
 ||cm-in.americanexpress.com^
@@ -47094,7 +47079,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cod.bitrec.com^
 ||codata.ru^$third-party
 ||coddledchacona.com^
-||code.aimedads.com^
 ||code.ainsyndication.com^
 ||code.randomhouse.com^
 ||code.trygravity.ai/gr-pix.js
@@ -47279,7 +47263,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||colorfulalmond.com^
 ||colorfulbonsai.com^
 ||colorfulcandle.info^
-||colorfuleconomy.pro^
 ||colorfulrain.pro^
 ||colorfulsunset.com^
 ||colors.chamoji.com^
@@ -47996,14 +47979,12 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||coolerpassagesshed.com^
 ||coolestreactionstems.com^
 ||coolgarden.mobi^
-||coolgarden.pro^
 ||coolishrocked.com^
 ||coolplume.info^
 ||coolretargeting.com^
 ||coolserving.com^
 ||coolsphere.biz^
 ||coop.vmware.com^
-||coopeefugles.com^
 ||cooperative-reveal.com^
 ||cooperativepop.com^
 ||coosync.com^
@@ -48018,7 +47999,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||coppedairshed.cyou^
 ||coppedfirm.com^
 ||copperegg.com^$third-party
-||coppssomasloatuko.cfd^
 ||copush.com^$third-party
 ||copyrightcontent.org/e/
 ||coquitagony.com^
@@ -48093,6 +48073,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cosmi.io^$third-party
 ||cosmic*.co/wp-content/uploads/*.gif|
 ||cosmo.ru/*/.js?i=*&r=
+||cosmosdawn.org^
 ||cosmosmountain.com^
 ||cosmosstorm.mobi^
 ||cosmosstorm.pro^
@@ -48518,7 +48499,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||crobotb.com^
 ||crocetta.viessmann.it^
 ||croea.com^$3p
-||crohnaio.click^
 ||crommecantalagrumps.cfd^
 ||crookedrodham.com^
 ||croppiegonofs.click^
@@ -48558,6 +48538,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||crumpetprankerstench.com^
 ||crunchbase.com/rw7M6iAV/init.js
 ||cruncherpatiencestoreroom.com^
+||crunchyguestenjova.cyou^
 ||crunchyroll.com/tracker?
 ||crunkwallaby.com^
 ||cruntn.receno.com^
@@ -48566,7 +48547,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cruzswim.org^$popup
 ||crvayw.kagunosato.com^
 ||crwdcntrl.net^
-||crwdranche.cyou^
 ||crxcr2.com^
 ||crxcra.com^
 ||crxeakhm.com^
@@ -48756,6 +48736,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cufroa.aboutyou.be^
 ||cuhafanidqkzz.space^
 ||cuioxbqi.com^
+||cujwhuarbk.de^
 ||cul54n.bz7plzywlwbuhpf2eqcle.cyou^
 ||culcitganm.in^
 ||culinar9sync.com^
@@ -48773,12 +48754,14 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cunjahtewly.com^
 ||cunnermikveh.cyou^
 ||cunnijouncyterai.cyou^
+||cunzamashak.com^
 ||cupakvmuzarbk.site^
 ||cupbearergrowllurch.com^
 ||cupfox*.com/statics/js/ing.js
 ||cupfulsrubasse.com^
 ||cuplikenominee.com^
 ||cupoabie.net^
+||cuprumbenet.com^
 ||cups.republicoftea.com^
 ||cuqirphyxcgjl.site^
 ||curageglandergenii.cyou^
@@ -48787,7 +48770,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||curated.fieldtest.cc^
 ||curatnestful.com^
 ||curbingspider.com^
-||curdledmartius.click^
 ||cure.trueface.org^
 ||curiarawolfkin.com^
 ||curious.cognyte.com^
@@ -49017,6 +48999,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||cytitisaffords.com^
 ||cytose.xyz^
 ||cyushvqqchgcl.space^
+||cyvpbtenenkvm.site^
 ||cyvxfq.jennikayne.com^
 ||cz-anag.m-shop.me^
 ||cz-babynabytek.m-shop.me^
@@ -49330,6 +49313,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||d2j042cj1421wi.cloudfront.net^
 ||d2j1fszo1axgmp.cloudfront.net^
 ||d2j74sjmqqyf26.cloudfront.net^
+||d2jgih9urxpa47.cloudfront.net^
 ||d2jsvulelid3e4.cloudfront.net^
 ||d2jycu2xjxmle1.cloudfront.net^
 ||d2kdl5wcwrtj90.cloudfront.net^
@@ -49667,7 +49651,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||danielsmoving.actonservice.com^
 ||daniujiaoyu.com/js/zk
 ||daniuxuexiao.org.cn/js/zk
-||dannockroak.click^
 ||danorenius.com^$third-party
 ||danstr.fun^
 ||dantaradiohd.net^
@@ -49694,7 +49677,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||darnexkainite.com^
 ||darnobedienceupscale.com^
 ||dart.onjoyri.de^
-||dartleschili.rest^
 ||darzaibcxqglm.space^
 ||dasegurdle.click^
 ||dash.getsitecontrol.com^
@@ -50320,6 +50302,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||davitsasin.rest^
 ||dawac.com^
 ||dawin.tv^$third-party
+||dawkshyponea.click^
 ||dawnaspen.biz^
 ||dawnfilthscribble.com^
 ||dawnsunset.me^
@@ -50561,6 +50544,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dealfastfood.openapp.link^
 ||dealmoon.com/build/js/www/home/activity-pop/index.
 ||dealnews.com/lw/ul.php
+||dealtoneoddly.com^
 ||dealxplorer.org^$popup
 ||deanindites.cfd^
 ||dear-soil.com^
@@ -50845,7 +50829,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||deut1.fdj.fr^
 ||deut2.fdj.fr^
 ||deut3.fdj.fr^
-||deutontaper.cyou^
 ||deuxseethe.com^
 ||dev-app.insprd.co^
 ||dev-business.stc.com.sa^
@@ -50968,6 +50951,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dfw.bakerbrothersplumbing.com^
 ||dfwortqfzbrxb.space^
 ||dfxwdc.com^
+||dfyovggpy.in^
 ||dg.champion-compressors.com^
 ||dg.compair.com^
 ||dg.irco.com^
@@ -51111,7 +51095,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||diauferulas.cfd^
 ||dibaiweiai.com^
 ||dibbedunbrand.com^
-||dibblesrabbishsergei.cyou^
 ||diboji.class101.net^
 ||dibromtrikayaemulsic.cyou^
 ||dibsemey.com^
@@ -51529,7 +51512,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||distrowatch.com/images/k/
 ||distrustuldistrustulproprietor.com^
 ||dit.whatsapp.net.iberostar.com^
-||ditesmanteel.click^
 ||ditingmingiewitted.cyou^
 ||ditorialproce.biz^
 ||ditose.xyz^
@@ -51848,6 +51830,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dobytowsy.com^
 ||doc88.com^*/count.js
 ||doccd.xyz^
+||docentsnereite.cfd^
 ||docer.org/static/utils/jquery.min.js
 ||doceree.com^$third-party
 ||docin.com/building/getAdvById.
@@ -51951,7 +51934,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dorcel.com/_stats/
 ||doremido.com^
 ||dormanttheron.com^
-||dormstythes.com^
 ||dormtherapy.com/jAYekY18/init.js
 ||dornrusky.com^
 ||doservinculo.com^
@@ -51972,7 +51954,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dotvox.actonservice.com^
 ||doubanio.top^
 ||double.net^
-||doubleacingawheel.cyou^
 ||doubleclick-cn.net^
 ||doubleclick.com^
 ||doubleclick.net^
@@ -52122,13 +52103,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||drbwaqmjzeomt.site^
 ||dreamcounter.de^$third-party
 ||dreamdata.cloud^$third-party
-||dreamertrompil.com^
 ||dreamlikefostergala.com^
 ||dreamlikeverse.com^
 ||dreamserve.dev^$3p
 ||drebz4f.shop^
 ||dreckblaverargine.cyou^
-||dreckbonitoscueva.cfd^
 ||dreemdmbabys.oss-cn-guangzhou.aliyuncs.com^
 ||dreesmudbank.com^
 ||dreidlmogote.click^
@@ -52272,7 +52251,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dstimaariracon.org^
 ||dstmsz.click^
 ||dstuobsyygyjq.website^
-||dsvkxa.com^
 ||dsvmgu.snipes.it^
 ||dsxlez.com^
 ||dsxwbg.com^
@@ -52353,7 +52331,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dukkerpunkin.rest^
 ||dukkhagrumpy.com^
 ||dulcelykankie.com^
-||dulcinflowers.cyou^
 ||dulcityoverby.cfd^
 ||duleonon.com^
 ||dulojet.com^
@@ -52411,6 +52388,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||dvenkbn.icu^
 ||dvh66m0o7et0z.cloudfront.net^
 ||dvhcob.jtrip.co.jp^
+||dvjrogscfapri.website^
 ||dvmgjjzohpkil.site^
 ||dvmira.keskisenkello.fi^
 ||dvmqofyiyqkqe.site^
@@ -52778,7 +52756,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||earringsatisfiedsplice.com^
 ||earth.cointelegraph.com^
 ||eartismadeofl.org^
-||earwigparcher.com^
 ||easelunawarefunds.com^
 ||easeus.com/default/js/aff_buy_tracking.js
 ||eashegggxcmns.website^
@@ -52825,7 +52802,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||eaycvhjga.com^
 ||eazfiwbshznio.site^
 ||eazydata.io^$third-party
-||eazyleads.com^
 ||eb.bewithyou.jp^
 ||eb.informabi.com^
 ||eb.o-b-labo.com^
@@ -53109,6 +53085,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||edisound.com/api/p/stats
 ||edition25.com^
 ||edivcmjhfjpvp.site^
+||edlilu.com^
 ||edm.healthroundtable.org^
 ||edm.neoslife.com.au^
 ||edmondgroovy.com^
@@ -53322,7 +53299,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ejkmld.tradus.com^
 ||ejkmowodsmohn.online^
 ||ejlytics.editorji.com^
-||ejmilsccgucyno.com^
 ||ejnsfzktbhwsc.website^
 ||ejolul.xyz^
 ||ejpcuw.mitsubishilaval.com^
@@ -53395,6 +53371,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||elevatorpartsbuy.com^
 ||elevenfounte.cyou^
 ||elevenlabs.io/hog/e/
+||elevonsbunks.cfd^
 ||elfqkfunkqddj.online^
 ||elfwortumbrere.click^
 ||elgas.actonservice.com^
@@ -53412,6 +53389,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||elitics.com^$third-party
 ||elitismcanaceeboatmen.cyou^
 ||eljecyxnurzhi.online^
+||elkunbalanceunfounded.com^
 ||ellanpogies.com^
 ||ellcushingtissues.cfd^
 ||ellipticalpromotion.pro^
@@ -54275,7 +54253,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||entsnotesq.fun^
 ||envato.market/i/
 ||enveilkyrialemidleg.cfd^
-||enverkxou.com^
 ||enviespiligan.cfd^
 ||enviou.com.br^$third-party
 ||envious-attention.com^
@@ -54601,6 +54578,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||etracker.noon.com^
 ||etregh.fun^
 ||etrigue.com^$third-party
+||etrogimhorses.cyou^
 ||etrust.eu^$third-party
 ||etrvfx.xyz^
 ||ets.ni.com^
@@ -54923,7 +54901,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||evergage.com/beacon/
 ||evergage.com^$third-party
 ||evergage1.actonservice.com^
-||everlasting-inflation.com^
 ||eversource.actonservice.com^
 ||everyaction.com/v1/Track/
 ||everybodycollecteagle.com^
@@ -54996,6 +54973,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||exactag.com^$third-party
 ||exactedpositcoenoby.cfd^
 ||exactrondel.cyou^
+||exactstibinedevisor.cyou^
 ||exacttarget.com^$~subdocument,third-party
 ||exalted-engineering.com^
 ||exaltedsleep.com^
@@ -55021,6 +54999,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||excitead.com^
 ||excited.me^$third-party
 ||excitedcanoe.com^
+||excitedcello.pro^
 ||excitedriver.pro^
 ||exclusiveclicks.com^$third-party
 ||excsyrv.cn^
@@ -55668,7 +55647,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||fe.imdada.cn/meridian/unify.min.js
 ||fe87iet9ki6ciq2.4mib7g1kh6b1lutttzr8qrwn.cfd^
 ||fea-cfd.simutechgroup.com^
-||fearful-courage.pro^
 ||feathr.co^$third-party
 ||featishmalouah.com^
 ||feature-flag-edge.live.clickbus.net^
@@ -55757,9 +55735,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||fespzx.sfr.fr^
 ||festivebloom.org^
 ||festiveglove.pro^
+||festivehorse.com^
 ||festo.actonservice.com^
 ||fetch.gethuan.com^
 ||fetlife.com/ads/
+||fetose.xyz^
 ||feuageepitoke.com^
 ||feuqzl.woolrich.com^
 ||fevilsor5.net^
@@ -55873,6 +55853,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||figma.com/api/web_logger/
 ||figpii.com^$third-party
 ||fiimox.lebenskraftpur.de^
+||fiizyonzrtjci.website^
 ||fijgrian.in^
 ||fiksu.com^$third-party
 ||fiktvlnc.icu^
@@ -55917,7 +55898,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||filter-eu.srvqk4.com^
 ||filter.a1.0network.com^
 ||filter.adconclave.com^
-||filter.adexone.com^
 ||filter.adexpressmarketing.com^
 ||filter.adoptimix.com^
 ||filter.adquint.com^
@@ -55940,6 +55920,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||filter.pops.gg^
 ||filter.programmaticnexus.com^
 ||filter.ripamatic.com^
+||filter.srqck1.com^
 ||filter.trackifyy.com^
 ||filter.trackingnodesecure.com^
 ||filter.xmlads.com^
@@ -55983,7 +55964,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||finisheddaysflamboyant.com^
 ||finley.fecinc.com^
 ||finley.finleyusa.com^
-||finnacknearby.com^
 ||finreporter.net^
 ||fintechpi.com^
 ||fionamignon.com^
@@ -56034,7 +56014,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||fitlyhenwise.cyou^
 ||fitrinsysrcxe.website^
 ||fittilyascentsnaukrar.cyou^
-||fitting-value.pro^
 ||fitymi.app/js/script.js
 ||fivcpedanpvmr.space^
 ||fiverr.com/api/v1/activities
@@ -56064,6 +56043,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||fjjmnh.com^
 ||fjkdtjhmvbece.online^
 ||fjkjaj.peterhahn.nl^
+||fjlinqbknzoqc.site^
 ||fjmnpvnmxugih.space^
 ||fjmxebyljkisl.space^
 ||fjnewmaqhadha.online^
@@ -56231,6 +56211,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||flux-cdn.com/client/ukiuki/flux_wikiwiki_AS_TM_AT.min.js
 ||flux-cdn.com/plugin/common/analytics/
 ||flux.com/geo.html?
+||fluxads.com^
 ||fluxingreloveleftest.cfd^
 ||fluxtech.ai^$3p
 ||flv2mp3.by/get-rtb-url
@@ -56301,6 +56282,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||fnxambandjbth.site^
 ||fo.tiqu.io^
 ||fo.zhangbaochang.top^
+||foalsbrutifyreflash.cyou^
 ||foamilyreif.com^
 ||foavyfbidcctu.space^
 ||focallysufism.com^
@@ -56497,11 +56479,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||fortvision.com^$third-party
 ||foruftuiov.com^$document
 ||forum.zuvio.com.tw/api/article/finish
-||forumstalis.cyou^
 ||forvayburlaps.com^
 ||forzubatr.com^
 ||fosjbopwndlgd.space^
 ||fossilsapnea.cfd^
+||fossilsdorbug.com^
 ||fotbollskanalen.se^$ping
 ||fotocommunity.de/track/
 ||fotomoto.com/analytics/
@@ -56801,8 +56783,8 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||frightened-half.com^
 ||frighteningrelative.com^
 ||frightunix.cfd^
-||fringewroth.rest^
 ||friont.xyz^
+||frissndxgvwot.site^
 ||frizersavorer.com^
 ||frizzylassieslevulin.cyou^
 ||frjslaaqiydqq.website^
@@ -57359,8 +57341,10 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gammachug.com^$third-party
 ||gammaclown.com^
 ||gammaplatform.com^
+||gandrad.org^
 ||gandulpipery.rest^
 ||gangingterass.rest^
+||gangwaynumberprivacy.com^
 ||gankana.com^
 ||gannett-cdn.com/partner/vendor/gntx-pbjs.js
 ||gannettdigital.com/capture_logger/
@@ -57435,7 +57419,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gayxnow.com/static/js/vxg-cartes.min.js
 ||gayxnow.com/static/js/vxg-fapcash.
 ||gayxnow.com/static/js/vxg-relais.js
-||gayxnow.com/static/js/vxg-socle.js
 ||gazabosabrine.cyou^
 ||gazabosalanylisonomy.cyou^
 ||gazettepoulet.com^
@@ -57636,7 +57619,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gergdsbjhpvan.site^
 ||gernoakdlrqem.site^
 ||gerontmulls.cyou^
-||gervaistowns.rest^
 ||gesmszfpuuiop.site^
 ||gestiondocumentaire.ricoh.fr^
 ||get-beta.kabbee.com^
@@ -57964,6 +57946,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gif.7tv066.com^
 ||gif1.gifi.fr^
 ||gifcdncn.trafficmanager.net^
+||gifrvvbbxgfmu.site^
 ||giftcalyon.com^
 ||giftedbasin.info^
 ||giftedbelt.com^
@@ -57995,6 +57978,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gimpsgenips.com^
 ||ginchoirblessed.com^
 ||gingalbarky.com^
+||gingerjar.website^
 ||gingubbin.com^
 ||ginkeats.cyou^
 ||ginmon.efscle.com^
@@ -58006,6 +57990,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||giphy.com^$removeparam=ref
 ||giquhome.com/0/sendEventV2
 ||giraff.io^$third-party
+||giriucon.com^
 ||girlgaminghq.org/iframe/*?iframe&xapp=*&ag_custom_domain$3p
 ||girls-games.org/bnr/
 ||girlsofdesire.org/images/girlsofdesire.org/analytics.js
@@ -58024,7 +58009,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||givefreely.com/ingest/
 ||giveynerts.rest^
 ||givindiode.cyou^
-||givingsol.com^
 ||givoiq.nichiigakkan-careerplus.jp^
 ||givxxujxyxqjm.site^
 ||giwltihiknix.in^
@@ -58056,6 +58040,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gkcjgtrtvpiwu.online^
 ||gkcjqhhdgkcee.site^
 ||gkcqyo.aquazzura.com^
+||gkcsoxtdscnef.online^
 ||gkdhzwdvwkmeu.online^
 ||gkdtxwsvqnjxt.site^
 ||gke.econodata.com.br^
@@ -58069,6 +58054,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gkopqp.coccodrillo.eu^
 ||gksqdt.reitmans.com^
 ||gkwphcy2n1ini11.cfd^
+||gkwspgpwrjwhl.space^
 ||gkx.gokwik.co/gke/
 ||gkx.gokwik.co/kp/api/v1/fp/
 ||gkyxchovwgbyw.online^
@@ -58076,7 +58062,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gl5g98t0vfjb.panprices.com^
 ||gladeclover.com^
 ||gladeriver.pro^
-||glairedsubfile.com^
 ||glam.com/cece/agof/
 ||glam.com/ctagsimgcmd.act?
 ||glam.com/jsadimp.gif?
@@ -58252,6 +58237,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gnddsiyjqyqem.website^
 ||gndmnrh.cn^
 ||gnezdo.ru^$third-party
+||gnezinfkeksoq.space^
 ||gnfjvt.radpowerbikes.com^
 ||gnfqtz.smartphoto.se^
 ||gnh2.destinia.lv^
@@ -58926,7 +58912,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||goldsilbershop.de/go.cgi?
 ||goldstats.com^$third-party
 ||goldtraders.or.th/*/advertisement.gif
-||goldtraders.or.th/api/Banner^
 ||goldtraders.or.th/uploads/banner/
 ||golem.de/staticrl/scripts/external/snow-390-min.js
 ||golem.de/staticrl/scripts/golem_cpxl_
@@ -59074,6 +59059,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||goolijta.com^
 ||gooloeboonpia.com^
 ||gooo.al^$third-party
+||goopyjo.rest^
 ||goosebomb.com^
 ||goosebomb.com^$popup
 ||goosierappetit.com^
@@ -59263,7 +59249,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gravicushabti.com^
 ||gravitec.net^$third-party
 ||gravity4.com^$third-party
-||gray.unlikebuck.com^
 ||graylog.prod.cams.run^
 ||grazingmarrywomanhood.com^
 ||grc.openapp.link^
@@ -59356,7 +59341,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||grop.net^
 ||grosslydicastsgoodish.cyou^
 ||grotesquephilosophy.com^
-||grotesquestate.pro^
 ||grotsilly.com^
 ||grotwcidnkazq.website^
 ||grotzenzelotic.com^
@@ -59374,7 +59358,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||groupon.com/analytic/
 ||groupondata.com/tracky
 ||groups.heatexperience.com^
-||grouseruncastbarfing.cyou^
 ||groutoozy.com^
 ||groutpwuxu631tx4hr.rest^
 ||grow.business.xerox.com^
@@ -59385,7 +59368,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||grownuphomage.com^
 ||growth-channel.net^
 ||growthbuddy.app^
-||growthjymold.com^
 ||growthmodemarketing.actonservice.com^
 ||growthrx.in^$third-party
 ||growthsrigging.com^
@@ -59531,7 +59513,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||guitarlearning.deplike.com^
 ||guizhouxinsheng.com^
 ||gujkj.cn^
-||gujratiniduli.rest^
 ||gukahdbam.com^
 ||guke.name^
 ||gulf.moneroocean.stream^
@@ -59543,7 +59524,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gundieembowed.com^
 ||gunglacings.com^
 ||gunhccijppehj.com^
-||gunlcheerio.com^
 ||gunont.xyz^
 ||gunportmanaged.rest^
 ||gunzblazingpromo.com^
@@ -59609,9 +59589,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gwertyuadf.com^
 ||gwg51.com^
 ||gwguyh.edreams.es^
+||gwgzpmgbyasxq.online^
 ||gwhbladbytxd.com^
 ||gwizal.yumbutter.com^
 ||gwj9m8q8wk.tbuejhijtjq842e.cyou^
+||gwlcoourxqvpk.site^
 ||gwmrb.cn^
 ||gwmtracking.com^$third-party
 ||gwqqrqqpupvvm.site^
@@ -59658,11 +59640,9 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||gybles.shopee.ph^
 ||gydwdxgyhthvt.website^
 ||gyehtm.thebridge.it^
-||gyh4u2mzcvmij3yg.cfd^
 ||gyhgcgj.xyz^
 ||gyjinchuang.vip^
 ||gyjp8i1tmrtg5u.rest^
-||gymelwilliplasmin.cfd^
 ||gymnurenoilage.com^
 ||gypowdr.com^
 ||gyq3bew.icu^
@@ -59750,7 +59730,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hacde3.icu^
 ||hacde5.icu^
 ||hacde6.icu^
-||hackeempangara.com^
 ||hackeraa.xyz^
 ||hacksplaining.com/track
 ||hacx60.com^
@@ -59766,7 +59745,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||haggeistrapttoro.cyou^
 ||haggletsuba.com^
 ||haginsensiblesupervise.com^
-||hagseedtotquot.click^
 ||hahamx.cn/images/banner/
 ||hahusa.top^
 ||hai8g.com^
@@ -59788,7 +59766,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hakdowress.cfd^
 ||hakgwoliuzcmq.site^
 ||hakimbabi.com^
-||hakluqornnp.in^
 ||hakurei.cdnbo.org^
 ||hal.courrierinternational.com^
 ||halesrevenge.rest^
@@ -59808,7 +59785,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hamburger-stadtplan.com/t.gif
 ||hamiltstikine.rest^
 ||hamiticquinspasms.cyou^
-||hammybashaw.com^
 ||hamropatro.com/images/rotating-ads/
 ||hamsastatize.cyou^
 ||hanadev.branch.rocks^
@@ -59857,8 +59833,10 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||happyleafmotion.com^
 ||happyleafmotion.com^$all
 ||happylength.com^
+||happymisborn.click^
 ||happysex.ch/app_jquery/Tracking.js
 ||hapying.com^
+||harborwick.xyz^
 ||hardcoretrayversion.com^
 ||hardexpendstrategy.com^
 ||hardinet.actonservice.com^
@@ -59873,7 +59851,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hariken.co^$third-party
 ||haringmohurs.com^
 ||harlan.actonservice.com^
-||harlmanjacktrove.cfd^
 ||harman.epoise.com^
 ||harmantest.epoise.com^
 ||harmbarhal.cyou^
@@ -60192,7 +60169,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||helvintorture.cfd^
 ||hemblx.vans.cl^
 ||hemnes.win^$third-party
-||hemodiasansi.cfd^
 ||hemylmepsmnq.com^
 ||henanqiuzhige.com^
 ||hendsnipes.com^
@@ -60565,6 +60541,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hjyumtm65zzv4pc5bytjf.rest^
 ||hk-go.experian.com^
 ||hkaxobyaktrph.site^
+||hkbzwsefgiagp.site^
 ||hkctmldg.icu^
 ||hkgcizurkf.com^
 ||hkj8.evobanco.com^
@@ -60776,6 +60753,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hoppingutopias.com^
 ||hoppledcpus.com^
 ||hoptopboy.com^
+||hoqdxppxjmhxc.space^
 ||horacemann.actonservice.com^
 ||horairesdouverture24.fr/ar.js
 ||horasavulses.cyou^
@@ -60986,6 +60964,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hsfbpp.xyz^
 ||hsforms.com/embed/v3/counters.gif
 ||hsfoyfreacgkc.website^
+||hslajhberzrfe.website^
 ||hslbahu.top^
 ||hsleadflows.net^
 ||hslkll.psychic.de^
@@ -61200,6 +61179,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||hwivedn.icu^
 ||hwkfzf.meinauto.de^
 ||hwkozyzireaod.online^
+||hwmskouguyupe.online^
 ||hwnmhi.sunbeltrentals.com^
 ||hwnod.xyz^
 ||hwpub.com^$third-party
@@ -61430,7 +61410,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ibpxl.net^$third-party
 ||ibqkjbw.com^
 ||ibqoiuyqonaxb.space^
-||ibradome.com/interstitial-ad.js^
 ||ibstshhenwpgr.online^
 ||ibsynskkqwjve.website^
 ||ibtimes.com/front/js/counter.js
@@ -62389,6 +62368,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||imeetcentral.pgi.com^
 ||imetrix.it^$third-party
 ||imf.org/Assets/IMF/js/SocialScript.js
+||imfotnmabfzhn.site^
 ||img-static.com/CERISE.gif?
 ||img.91p51.com^
 ||img.aonunited.com^
@@ -62605,6 +62585,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||indeed.com^$removeparam=/^[a-z]*tk=/
 ||indeed.com^$removeparam=alid
 ||indeed.com^$removeparam=from
+||indefinitelytonsil.com^
 ||independence.americanportfolios.com^
 ||independent.co.uk/iframe/native-cookiesync-frames.html
 ||index.ru^$third-party
@@ -63497,6 +63478,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||injunfluky.cyou^
 ||injuredripplegentleman.com^
 ||injusticebakery.com^
+||inkblotter.site^
 ||inkfeedmausoleum.com^
 ||inklinkor.com^
 ||inkmanmuons.rest^
@@ -63639,6 +63621,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||insistent-worker.com^
 ||insistentdevil.com^
 ||insitemetrics.com^$third-party
+||insitepromotion.com^
 ||insitez.blob.core.windows.net^
 ||insnative.com^
 ||insolubledoomedbenignity.com^
@@ -63852,7 +63835,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||invoca.net^$third-party
 ||invoca.solutions^$third-party
 ||invol.co^
-||inwithnonplus.cfd^
 ||inwraptbanjosgook.cyou^
 ||inx-corp.actonservice.com^
 ||inzicht.cz.nl^
@@ -63909,6 +63891,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||iouqffpdzjfgf.online^
 ||iovation.com^$third-party
 ||ioxqdp.leatherology.com^
+||iozsaczttsvek.site^
 ||ip-adress.com^$3p
 ||ip-check-perf.radar.cloudflare.com^$third-party
 ||ip-label.net^$third-party
@@ -63949,6 +63932,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ipfingerprint.com^$third-party
 ||ipfounder.net^$all
 ||ipfrom.com^$third-party
+||ipgcpiugylkvj.space^
 ||ipgp.net^$third-party
 ||ipgsgtptgatf.xyz^
 ||iphoneaddict.fr/wp-content/*/counter.php
@@ -64099,6 +64083,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||irs03.com^
 ||irsbijjrizwfe.com^
 ||irtefs.xyz^
+||irtya.com^
 ||irtyf.com^
 ||iruacwa.xyz^
 ||irurng.wondershare.jp^
@@ -64275,6 +64260,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||iwgfdj.iko-yo.net^
 ||iwhdxopdaqowh.online^
 ||iwhzhi.packstyle.jp^
+||iwifjwtoawvqn.site^
 ||iwjorloolsmhw.online^
 ||iwl2d7pa4yx1.www.logology.co^
 ||iwlnpw.claudiepierlot.com^
@@ -64385,7 +64371,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||jachtsingey.cfd^
 ||jackalvalvata.cfd^
 ||jackdd.xyz^
-||jackerskilned.cyou^
 ||jackknifemonuments.com^
 ||jacksonyee.club^
 ||jacobicraws.com^
@@ -64472,7 +64457,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||jaya9.app/?af=$document
 ||jaya9bangla.com/?af=$document
 ||jaybirdcalean.com^
-||jayeshjailorsmailer.cfd^
 ||jaygeefarmost.rest^
 ||jayhou.top^
 ||jazjszpwvbqvj.site^
@@ -64708,7 +64692,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||jifjai.instamotion.com^
 ||jifyelda.top^
 ||jiglkxgen.com^
-||jigsawnportly.rest^
 ||jiimrbhkizcrm.online^
 ||jiji.co.ke/tag_event
 ||jijolbmikj.in^
@@ -64857,7 +64840,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||joc.marketing.atafreight.com^
 ||jocelynrace.com^
 ||jochenanabata.guru^
-||jockerspraich.com^
 ||jockey.com/event/
 ||jockey.com/scripts/omt-base.js
 ||jockosigh.com^
@@ -65316,7 +65298,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||jwehfrayrasru.online^
 ||jweoe.xyz^
 ||jweqai.amen.fr^
-||jwestzlioaqo.com^
 ||jwgcxv44ne5mcmw.cfd^
 ||jwkgmcrrpxgqw.website^
 ||jwlvlo.icaniwill.dk^
@@ -65625,16 +65606,18 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kdvmnn.com^
 ||kdwtwlinnb.com^
 ||kdyifvhhpoofe.online^
+||kdywgadlwddos.website^
 ||kdzntsuevqaly.website^
 ||kebarleora.cfd^
 ||kebi1.top^
 ||kebobbittejigote.cyou^
 ||kebpln.darngoodyarn.com^
-||keckedgrucche.cfd^
 ||kecnsgpqgsxwb.space^
 ||kee7l5zj.xyz^
 ||keelsgashedcruller.cyou^
 ||keen.io^$third-party,domain=~keen.github.io|~keen.io
+||keencocoa.mobi^
+||keencocoa.pro^
 ||keenersfulcrum.com^
 ||keenlamp.com^
 ||keenporch.org^
@@ -65769,7 +65752,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kickfire.com^$third-party
 ||kicksstingemoped.cfd^
 ||kickstarter.com/Uy3R669N/init.js
-||kidbryquk.in^
 ||kiddbs.baby-calendar.jp^
 ||kidsdeservethebest.childrenswi.org^
 ||kidsdeservethebest.chw.org^
@@ -65890,6 +65872,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kkmbbvz.xyz^
 ||kkpgv2.xunlei.com^
 ||kksuce.hankoya.com^
+||kkvwti8b74h1kh.cfd^
 ||kkwnxpf1b.t8ofy7q3w3hlwftbqqo9.cyou^
 ||kkylx.xyz^
 ||kkyzotghkrbiu.site^
@@ -65989,6 +65972,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kninigbjgalez.site^
 ||knixlyhtqfroz.site^
 ||knjcsonpo.com^
+||knjkw6kvgiv57c6.rest^
 ||knjmhmk.com^
 ||knjybs.luminis-films.com^
 ||knkmrytbzcboo.site^
@@ -66008,7 +65992,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||know.gimmal.com^
 ||know.wolterskluwerlr.com^
 ||knowacaliforniafarmer.com^
-||knowethlethiedturbeh.cfd^
 ||knowledge.equitymethods.com^
 ||knowledge.fdbhealth.com^
 ||knowledge.vaisala.com^
@@ -66132,6 +66115,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kqgjlaunyqwrk.online^
 ||kqhckf.outfits24.de^
 ||kqhi97lf.de^
+||kqilbev9jpzil2zln.rest^
 ||kqkcoq.vidaxl.fr^
 ||kqkydl.postel-deluxe.ru^
 ||kqrdcenvvpghy.space^
@@ -66302,6 +66286,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kwbpge.jra-van.jp^
 ||kwcmrfb.cn^
 ||kwdgudw.cn^
+||kwdrhyfeqxrez.site^
 ||kwfiaakcpxuvs.website^
 ||kwgjchwfrauim.online^
 ||kwgs.letudiant.fr^
@@ -66329,10 +66314,12 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kxcdn.com/assets/js/script.js
 ||kxcdn.com/prj/
 ||kxcdn.com/track.js
+||kxchzwshjxgjk.space^
 ||kxcohulpwpodi.site^
 ||kxcp365.com^
 ||kxkplkdjajlxg.online^
 ||kxkvpn.josera.de^
+||kxlnkcfmwzvkl.space^
 ||kxm1b0u.com^
 ||kxmrwu.ibarakinews.jp^
 ||kxrpfwsafwecb.space^
@@ -66374,6 +66361,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||kzhesi.corcoran.com^
 ||kzjkexn.cn^
 ||kzmual.superga.com^
+||kzneitfevdaas.website^
 ||kzsicw.chip.de^
 ||kzsicw.cinema.de^
 ||kzsicw.fitforfun.de^
@@ -66514,7 +66502,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||l5emn62rttbmcrc2wfgv8u54zryuf86z6.cfd^
 ||l7vbcj59r8ztxe.cfd^
 ||l80ays.com^
-||l855he4291rkrngfp63ul.cfd^
 ||l936.expressnews.com^
 ||l9k5z1zvjthlwx.rest^
 ||la.idgenterprise.com^
@@ -66659,7 +66646,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lapwkd.feelgood-shop.com^
 ||laraqfagsmjxw.space^
 ||larbcc.xyz^
-||larderpunting.click^
 ||laregione.ch/ext/av.php?
 ||large-ear.pro^
 ||largeconfusion.com^
@@ -66696,6 +66682,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||latomiabraless.com^
 ||lattertwae.rest^
 ||lauansaltire.com^
+||laudingangild.com^
 ||laugheeforelay.com^
 ||laugoust.com^
 ||launch-analytics-plugin.launchpotato.com^
@@ -67144,6 +67131,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lhinsights.com/collect?
 ||lhippac.cn^
 ||lhkfnjbffdxkk.space^
+||lhlbjadcdeuxh.space^
 ||lhlext.e-aircon.jp^
 ||lhmos.com^
 ||lhnckqpwxmycv.space^
@@ -67223,7 +67211,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lightboxcdn.com/static/identity.html
 ||lightenslush.com^
 ||lighterthinnerstronger.fiber-line.com^
-||lightheartedcampaign.pro^
 ||lightindividual.com^
 ||lightlypowerfulgourmet.com^
 ||lightminer.co^$third-party
@@ -68482,7 +68469,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||loader.mantis-intelligence.com^
 ||loader.netzwelt.de^
 ||loadingscripts.com^
-||loadtpastell.org^
 ||loadwave.io^
 ||loajawun.com^
 ||loamedrikshawhubby.cyou^
@@ -68762,6 +68748,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||loriotblowsy.com^
 ||lorrygirted.com^
 ||losecounter.de^$third-party
+||loshlimed.com^
 ||losjlilbhwhkc.website^
 ||losobo.xyz^
 ||lossiermnem.com^
@@ -68774,7 +68761,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lotuscard.cc/online/
 ||louchebuzzier.cfd^
 ||loud-hall.com^
-||louderarupa.cfd^
 ||loufqcdqtyemt.com^
 ||loungedcabrie.com^
 ||lourdoueisienne.website^
@@ -68950,6 +68936,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lps-info.arval.com^
 ||lpsbjtfetntvc.site^
 ||lptest.email-mobiledx.cjm.adobe.com^
+||lpthyplbmlpgm.site^
 ||lptrak.com^
 ||lpuaztdw.in^
 ||lpuqtu.propertyfinder.bh^
@@ -68957,6 +68944,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lpxmall.com^
 ||lpygsq.dorita.se^
 ||lpyxrp.thewodlife.com.au^
+||lpzvwxaqmlclv.online^
 ||lpzxed.em.com.br^
 ||lpzxed.superesportes.com.br^
 ||lpzxed.uai.com.br^
@@ -68971,6 +68959,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lqopyc.beermachines.ru^
 ||lqpgqbtafi.com^
 ||lqpzdi.coppel.com^
+||lqqflsothcnrc.website^
 ||lqqmyyszrvvsz.space^
 ||lqsowt.mona-mode.fr^
 ||lqukunpcegkfy.website^
@@ -69047,7 +69036,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ltcnetwork.mhainc.com^
 ||ltdczq.myhome.nifty.com^
 ||ltecrf.dhgate.com^
-||ltevamvc.in^
 ||lthbdc.become.co.jp^
 ||lthdzu.sercotelhoteles.com^
 ||ltht.tech^
@@ -69120,7 +69108,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||lunaform.site^
 ||lunulehorstes.rest^
 ||lunuletintaria.click^
-||luoakoasm.com^
 ||luogod.xyz^
 ||luohxs.com/*/*.kkvvxn
 ||luoyangjinmeii.com^
@@ -69473,12 +69460,10 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||machogodynamis.com^
 ||machreewhiz.com^
 ||machzorevans.rest^
-||maciesprososgoths.cyou^
 ||mackaytracking.newyorklifeinvestments.com^
 ||mackproject.com/tara.php$subdocument
 ||macromill.com/imp/
 ||macromill.com^$third-party
-||macularregauge.cfd^
 ||macx.cn/js/blockadblock.js
 ||macys.com/sitemonetization/v1/sponsored-products/
 ||macys.com/tag_path/
@@ -69513,7 +69498,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||magic.prism.gg^
 ||magicalanswer.com^
 ||magicalbonnet.pro^
-||magicalcarrot.com^
 ||magicalfern.info^
 ||magicalrecord.info^
 ||magicalsail.com^
@@ -69707,7 +69691,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||manufacturing.autodeskcommunications.com^
 ||manufdecoyerbidar.cyou^
 ||manullocusca.com^
-||manwisetitman.com^
 ||maobujie.com^
 ||maoskk.com^
 ||map.baidu.com/newmap_test/static/common/images/transparent.gif
@@ -69719,6 +69702,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mapixl.com^
 ||maple-grid.quiet-amber-cdn-63.workers.dev^
 ||maple-quill.nova-echo-cdn-34.workers.dev^
+||maple-shor.com^
 ||maplecoral.com^
 ||mapleundate.click^
 ||maploco.com^$third-party
@@ -71684,6 +71668,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mdxhon.allhomes.com.au^
 ||mdxlrtngidwrk.com^
 ||mdxprod.io/analytics.js
+||mdxxapra.com^
 ||mdxybxkdzwvng.site^
 ||mdygpoqpdzrbc.site^
 ||mdzowfoufvxix.space^
@@ -71995,6 +71980,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||merriam-webster.com/lapi/v1/mwol-search/stats/lookup
 ||mervhkjgcjuiw.site^
 ||mesalabs.actonservice.com^
+||mesmer.tools/api/v*/ad?
 ||message.alldata.com^
 ||message.sonicwall.com^
 ||messagebird.com/assets/fp.min.js
@@ -73786,7 +73772,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||minikenfiercen.com^
 ||minimumbaku.com^
 ||mininghub.club^$third-party
-||minionssuccor.com^
 ||miniurls.co/Webservices/jsParseLinks.aspx$script,third-party
 ||miniurls.co/visitScript/$script,third-party
 ||minizechins.cfd^
@@ -73828,7 +73813,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mishapshuddle.cyou^
 ||mishnahparoler.com^
 ||mismeetpernine.cfd^
-||mismetdeism.com^
 ||misoaphides.com^
 ||missaidbangala.com^
 ||missav*/herebyad
@@ -73867,7 +73851,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mitself.net^
 ||mitt.3.se^
 ||mitt3.3.se^
-||miwxoqcbiswmx.com^
 ||mix-omniture.rbs.com^
 ||mixadvert.com^$3p
 ||mixer.sina.cn^
@@ -73905,6 +73888,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mk.appwebel.com^
 ||mk.convera.com^
 ||mkcms.com/stats.js
+||mkcraahaebkkt.online^
 ||mkecozxxvaoul.website^
 ||mkegrnpeaaldz.space^
 ||mkg.colfondos.co^
@@ -74014,6 +73998,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mlog.aipai.com^
 ||mlohwiokwpuuf.space^
 ||mlpbbontwcvbj.online^
+||mlphxyfrhijol.online^
 ||mlqzau.koffer.com^
 ||mlstx.cn^
 ||mluszz.eyelashgarage.jp^
@@ -74047,10 +74032,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mmgg62.com^
 ||mmi.bemobile.ua^
 ||mmihezzwpdwub.online^
-||mmismm.com^
 ||mmkemxxzlmuof.website^
 ||mmkkhhnn.cn^
+||mmm5l.com^
 ||mmmdn.net^
+||mmmebnckiptmj.website^
 ||mmmumubktklfhl.com^
 ||mmobsz.edenviaggi.it^
 ||mmoplayerz.com^
@@ -74304,7 +74290,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||moosemist.com^
 ||mooseviolet.com^
 ||mooseway.com^$third-party
-||moostceils.rest^
 ||mootedacouchy.com^
 ||mopedisods.com^
 ||mopinion.com^$third-party
@@ -74377,7 +74362,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mountainmoon.me^
 ||mountainous-statement.com^
 ||mountainousjunior.pro^
-||mountainwillow.pro^
 ||mountainzenith.mobi^
 ||mounteehut.com^
 ||mouse3k.com^$third-party
@@ -74507,6 +74491,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mrktmtrcs.net^
 ||mrlscr.com^
 ||mrmnd.com^
+||mrntygyciriie.space^
 ||mrnvpucnrmezd.space^
 ||mroprospector.aviationweek.com^
 ||mrpdata.net^
@@ -74659,7 +74644,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mucosaldownlie.com^
 ||mud4.destinia.com.eg^
 ||mudircotrine.cfd^
-||mudlandstaiverrecepts.cfd^
 ||mudroom.aquadisco.xyz^
 ||mugapi.lazzarionline.com^
 ||muggarreedits.click^
@@ -74730,7 +74714,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mutinycross.com^
 ||mutinyhq.com^$third-party
 ||mutinyhq.io^$third-party
-||muwvt4gtf6c6cgt.cfd^
 ||muwyib.lettuce.co.jp^
 ||muxaxclatoqb.in^
 ||muxing.city^
@@ -74888,6 +74871,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||myfastcounter.com^$third-party
 ||myfeed.thalesgroup.com^
 ||myfenxi.com^
+||myffwhfritymw.website^
 ||myfidevs.io^$third-party
 ||myfinance.com/widget/
 ||myfreecams.com/mfc2/lib/o-mfccore.js
@@ -74981,7 +74965,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||mywebstats.com.au^$third-party
 ||mywebstats.org^$third-party
 ||mywondertrip.com^
-||myxineonsetstride.cfd^
 ||myxuak.mir-kubikov.ru^
 ||myxymnsqfgrql.online^
 ||myyrcrpjeuhdg.site^
@@ -75159,6 +75142,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||navlink.com/__utmala.js
 ||navrcholu.cz^$third-party
 ||navyrecentuproot.com^
+||nawobskilty.rest^
 ||nawpush.com^
 ||nawpyd.icu^
 ||naxos.lastampausa.com^
@@ -75213,7 +75197,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ncgqmzm.cn^
 ||nchxzmhr.com^
 ||nclllqmsarcyc.site^
-||ncmwkzpijn.com^
 ||ncmxwhf.icu^
 ||ncnfjasd.net^
 ||ncoejgexrebkk.online^
@@ -75243,6 +75226,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ndigcieazhcry.site^
 ||ndmais.com.br/tracking-parceiros-ndmais/
 ||ndmpotliuplln.online^
+||ndodermtudor.com^
 ||ndqcz0e.xyz^
 ||ndqkongzptvyp.website^
 ||ndroip.com^
@@ -75291,9 +75275,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||nejmqianyan.cn^$third-party
 ||nekgtz.bluestoneperennials.com^
 ||neko-san.fr/stats
-||nekochat.cloud^
-||nekochat.cloud^$document
-||nekochat.cloud^$popup
 ||nekostream.site^$script,3p
 ||nekoweb.org/.nekoweb-api/count-view
 ||nektonsrutate.com^
@@ -75430,7 +75411,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||neulion.vo.llnwd.net^*/track.js
 ||neural.myth.dev^
 ||neuralstemcell.com.cn/img/js.js
-||neurismredpoll.rest^
 ||neuronal.infunnel.inconcert.cloud/public/tracking/frame.html
 ||neurotrack.neurolake.io^
 ||never2never.com^
@@ -75459,6 +75439,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||newrrb.bid^$third-party
 ||news-headlines.co^
 ||news-info.gcgfinancial.com^
+||news-xrofobi.com^
 ||news.azcapitoltimes.com^
 ||news.banggood.com/mo/$image,third-party
 ||news.bestcompaniesgroup.com^
@@ -75620,6 +75601,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ngcbjq.frecuento.com^
 ||ngcouluirbgdk.online^
 ||ngds.sap.com^
+||ngefcxatenpvd.space^
 ||ngfiles.com/promos/
 ||ngghll.me.co.kr^
 ||nghdp.cn^
@@ -75630,6 +75612,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ngomatetryl.com^
 ||ngpvan.com/v1/Track/
 ||ngqedenika.com^
+||ngryfougnigzk.website^
 ||ngs.actonservice.com^
 ||ngs.ru/s/
 ||ngtepuarqhecq.online^
@@ -75754,7 +75737,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||nissifresh.com^
 ||nithisp.cn^
 ||nitridefrogeye.cyou^
-||nitrilplatoon.com^
 ||nitroflare.com/img/banners/
 ||nitropay.com^$3p
 ||nitrous-analytics.s3.amazonaws.com^
@@ -75766,11 +75748,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||niwugewicyzire.com^
 ||nixie.starlightnet.work^
 ||niyecladnocec.online^
+||nizojsxwama.de^
 ||njam.tv/tracking/
 ||njcengpianwang.cn^
 ||njcyt.com^
 ||njfjfxfexnldj.space^
-||njggviw711r3eful.cfd^
 ||njmuiimduidhf.online^
 ||njnlih.realitatea.net^
 ||njogejt.icu^
@@ -76044,7 +76026,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||novel-degree.pro^
 ||novelcool.com/files/js/auto_ads.js
 ||novelcool.com/files/js/yh_tj.js
-||novelpair.com^
 ||novemberadventures.name^
 ||novemberassimilate.com^
 ||novibet.partners^
@@ -76214,6 +76195,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||nsmetrics.vogue.com.au^
 ||nsouciwheres.org^
 ||nsoutnameeeler.cfd^
+||nsovyddzybcjc.space^
 ||nspmotion.com^
 ||nspot.co^
 ||nsqyfydtnqfny.online^
@@ -76304,6 +76286,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||nuquds.citizenwatch.com^
 ||nuqwe.com^
 ||nurjrezpenlrd.site^
+||nurobi.info^
 ||nurse.fastaff.com^
 ||nurse.trustaff.com^
 ||nurseryillnesssensation.com^
@@ -76484,6 +76467,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||o6z2a2kq8fatj3ch0x5ow6v82ha2gja8x8c7w6pc5gx2ls0zia7bx1n28b5d.com^
 ||o8.hyatt.com^
 ||o911o.com^
+||o93hug5l5wpfh5y.cfd^
 ||o9tt6h08li.execute-api.eu-west-1.amazonaws.com^
 ||oabnmx.jewelryexchange.com^
 ||oaclrst.cn^
@@ -76574,7 +76558,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||oceanicdreamcove.com^
 ||ochre-app.hotdoc.com.au^
 ||ochringptolemy.com^
-||ochrocuprose.click^
 ||oci.dyn.com^
 ||ocigortfddmnm.site^
 ||ocjhqsbhoyuht.website^
@@ -76711,6 +76694,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ofgfkiot.in^
 ||ofgjqsbqpgdpn.online^
 ||ofgreencolumn.com^
+||ofirpqhrklqxc.site^
 ||ofkosfvlbkkmo.space^
 ||ofkqiy.knowfashionstyle.com^
 ||ofmxmvqnshfef.online^
@@ -77111,7 +77095,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||omniture.yodlee.com^
 ||omniture443.partycity.ca^
 ||omniture443.partycity.com^
-||omnjlvarsxbxvz.com^
 ||omns.americanexpress.com^
 ||omns.crackle.com^
 ||omns.murdoch.edu.au^
@@ -77354,6 +77337,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||oocrzh.byojet.com^
 ||ooglealepers.com^
 ||oogneenu.net^
+||oohsjointer.com^
 ||ooksq.top^
 ||oolchymeuypvs.space^
 ||oolqjvvrxrlqt.website^
@@ -77590,6 +77574,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||orderlytwal.cfd^
 ||ordhinner.com^
 ||ordjilhcqpohm.online^
+||ordnasylapc.cyou^
 ||ordpmx.victorianplumbing.co.uk^
 ||oregonstate.actonservice.com^
 ||oremanga.net/wp-content/uploads/*.gif
@@ -77738,7 +77723,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||otalkkcdelhxi.website^
 ||otaserve.net^$3p
 ||otclick-adv.ru^$third-party
-||otcwhuojntr.in^
 ||otdzaggeslley.online^
 ||oteectqgvugij.site^
 ||otekyzejdxaax.online^
@@ -77803,6 +77787,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||otx23nu6rzon.prep.toppers.com^
 ||otykvxrlzibxj.website^
 ||ou.shutterfly.com^
+||oubkduyxwzmxy.website^
 ||oueia.xyz^
 ||ouest-france.fr/v1/javascripts/*-googletag-
 ||ouest-france.fr/v1/javascripts/*-prebid-
@@ -77860,7 +77845,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||outishlungyis.com^
 ||outlawcaltrapcrisply.cfd^
 ||outlawshilts.click^
-||outlinedesignateinstalment.com^
 ||outlook.live.com/ows/*/OutlookOptions/AdsAggregate
 ||outoctillerytor.com^
 ||outpush.net^
@@ -78363,7 +78347,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||palibzh.tech^
 ||palikarperukeshypoxis.cyou^
 ||palledanswer.com^
-||pallingwiddergypsied.cyou^
 ||palmertx.com/template/js/img-1.php
 ||palmitenan.cfd^
 ||palmyap.com^
@@ -78483,7 +78466,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||partners.etoro.com^$script
 ||partners.hostgator.com^
 ||partners.hourmediagroup.com^
-||partners.nationalmortgageprofessional.com^
 ||partners.redbull.racing^
 ||partners.singularlogic.eu^
 ||partnership.evolenthealth.com^
@@ -78724,7 +78706,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||peachr.tv/s.js
 ||peacocktv.com/intadsvod/ads.json
 ||peacocktv.com/intpsfvod/pub/
-||peacockvowel.com^
 ||peacyx.com^
 ||peakbeach.pro^
 ||peakcounter.dk^$third-party
@@ -78785,7 +78766,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||pennynetwork.com^$3p
 ||penshipgrobian.com^
 ||penton.com/analytics/
-||penupcodeinekipsey.cyou^
 ||penwxmqmsfucp.website^
 ||penza-online.ru^*/userstats.pl?
 ||people.cn/js/pa.js
@@ -78873,6 +78853,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||petametrics.com/*/modal
 ||petametrics.com^$third-party,domain=~athlonsports.com|~meidasnews.com|~telegraph.co.uk|~thestreet.com
 ||pets.channeladvisor.com^
+||pettishabtruse.click^
 ||pettlesdesray.rest^
 ||peukasrsihavele.org^
 ||pevdrkxf.com^
@@ -78904,7 +78885,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||pfqwbqs.cn^
 ||pftdmmc.xyz^
 ||pftk.temu.com^
-||pfuichorti.cyou^
 ||pfuyhr.schutz.com.br^
 ||pfwqhyprgtkic.space^
 ||pfyadupnldpdw.site^
@@ -78925,7 +78905,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||pgkozpsbzjrbz.website^
 ||pgkxhq.jamesallen.com^
 ||pglstatp-toutiao.com^
-||pgmediaserve.com^
 ||pgo99.com^
 ||pgpacqrwlvosp.online^
 ||pgpartner.com^
@@ -78939,7 +78918,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||pgt1.voyage-prive.es^
 ||pguovsybzatfr.space^
 ||pgwkjdrpbyhai.online^
-||ph.53y58p9v68otrl.cfd^
 ||ph.cto.new^
 ||phadia.thermo.com^
 ||phadia.thermofisher.com^
@@ -78981,6 +78959,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||phoningnapoo.rest^
 ||phonydepth.com^
 ||phoorned.com^
+||phoseenqueueboeotia.cfd^
 ||phosphocambogecroze.cfd^
 ||photobox.com/event
 ||photobox.com/logs
@@ -79081,7 +79060,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||pimpoint.inriver.com^
 ||pinalesazulite.cfd^
 ||pincerscuffy.com^
-||pinchessailyepouter.cfd^
 ||pine.clk.click^
 ||pine.nervecentral.com^
 ||ping-admin.ru^$third-party
@@ -79379,7 +79357,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||pla.wigglepixel.nl^
 ||placeantetrousviol.cyou^
 ||placemypixel.com^$third-party
-||placentapophis.cfd^
 ||pladform.ru^$third-party
 ||plafondsternal.cfd^
 ||plainsphere.pro^
@@ -79619,6 +79596,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||plexworks.de^$third-party
 ||plfestafa.com^
 ||plhalyosdpszk.website^
+||plibcdn.com/templates/base_master/js/jquery.ppdr2.min.js
 ||plibcdn.com/templates/base_master/js/jquery.shows2.min.js
 ||plicalsmeekedgrisset.cfd^
 ||pliing.com^
@@ -79819,6 +79797,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||pollpublicly.com^
 ||polluxnetwork.com^
 ||poloptrex.com^
+||polskaboxful.rest^
 ||polyad.net^
 ||polybuzz.ai/api/ad/
 ||polyfill-js.cn^
@@ -79952,6 +79931,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||posgrados.unisabana.edu.co^
 ||poshmark.com/trck/
 ||positiveankle.com^
+||positivebirch.com^
 ||positivebonnet.info^
 ||positivebonnet.org^
 ||positivebrook.com^
@@ -79964,6 +79944,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||possibilities.theajinetwork.com^
 ||possibilityfoundationwallpaper.com^
 ||posst.co^$third-party
+||possumheath.com^
 ||possumleaf.com^
 ||possumocean.com^
 ||post.carte-gr.total.fr^
@@ -80024,6 +80005,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ppgdyq.ideenmitherz.de^
 ||ppgqvz.bigmotoringworld.co.uk^
 ||pphwrevr.com^$third-party
+||ppirwidter.in^
 ||pplnjoow.com^
 ||pplpiq.pricerunner.se^
 ||ppmakl.oscarcalcados.com.br^
@@ -80080,6 +80062,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||prategybes.cfd^
 ||pravda.com.ua/counter/
 ||prawnyclomped.cfd^
+||praxeskotos.cfd^
 ||prchecker.info^$third-party
 ||prd-collector-anon.ex.co^
 ||prd-collector-platform.ex.co^
@@ -80143,6 +80126,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||prefillreavers.click^
 ||preflect.com^$third-party
 ||pregrados.javeriana.edu.co^
+||prehurl.com^
 ||prelandappslab.com^
 ||premiamebos.rest^
 ||premierbuyer.edm.globalsources.com^
@@ -81064,6 +81048,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||qchannel03.cn$third-party
 ||qchannel03.cn^
 ||qchannel03.cn^$third-party
+||qchucyvgfglay.site^
 ||qciwcxpuwiofv.website^
 ||qcjycg.com/template/conch/asset/js/hl
 ||qcloud.com/report.go?
@@ -81137,6 +81122,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||qfvvqvxfwkfjr.website^
 ||qfvwfi.convenii.com^
 ||qfwfbo.decofurnsa.co.za^
+||qfxjakcb.com^
 ||qgafxqrbwmmlz.site^
 ||qgattebgxqevk.website^
 ||qgaxjatxmllbt.space^
@@ -81276,6 +81262,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||qm.redbull.com^
 ||qmcjqrtnoxbmi.space^
 ||qmctrmtrmts.com^
+||qmcttvwtdhmge.website^
 ||qmcwpi.naturitas.es^
 ||qmdbfv.grautecnico.com.br^
 ||qmfcybwbf12.com^
@@ -81579,7 +81566,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||quinseggar.rest^
 ||quintarbustian.cyou^
 ||quintelligence.com^$third-party
-||quintesegests.rest^
 ||quiouhxxk.com^
 ||quircalharry.click^
 ||quircalsyndets.com^
@@ -81674,6 +81660,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||qwylpm.teljoy.co.za^
 ||qxakzox.cn^
 ||qxauwo.sportisimo.ro^
+||qxeejwallyvgf.online^
 ||qxehvnvppybos.website^
 ||qxgrdzrvxn.click^
 ||qxibrn.enviedefraise.fr^
@@ -81745,7 +81732,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||qzzfaxvnzi.com^
 ||qzzkhvzzfcses.space^
 ||qzzr.com/_uid.gif
-||qzzynz76mqrz5w.cfd^
 ||qzzzzzzzzzqq.com^
 ||r-ad.ne.jp^$script,third-party
 ||r-dev.urbansitter.net^
@@ -81905,6 +81891,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||rambler.ru/ts-metrics/
 ||rambokendna.cyou^
 ||rametsliquify.cyou^
+||ramexnightie.com^
 ||rammassanimoso.click^
 ||ramp.purch.com^
 ||rampanel.com^$third-party
@@ -82199,7 +82186,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||reauthenticator.com^
 ||reaverybarqueyogis.cyou^
 ||reavowsecoslocule.cyou^
-||reavowvrilled.cyou^
 ||rebaninfern.click^
 ||rebatojacketungrasp.cfd^
 ||rebelmouse.com/pharos/
@@ -82313,7 +82299,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||redlandsdailyfacts.com/script.js
 ||redleglamista.cfd^
 ||redlion.actonservice.com^
-||redoxesackton.rest^
 ||redpineapplemedia.com^$3p
 ||redretarget.com^$third-party
 ||redriedhelpedaculei.cyou^
@@ -82491,7 +82476,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||relieved-solution.com^
 ||relieved-understanding.com^
 ||relievedjoke.com^
-||relishsubsequentlytank.com^
 ||reliverpurloin.com^
 ||rellsagesamerence.com^
 ||relmaxtop.com^$third-party
@@ -82623,7 +82607,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||request.verisign.com^
 ||requestmetrics.com^$third-party
 ||rereddit.com^
-||rereerehone.cyou^
 ||rertrc.abc-mart.net^
 ||res-x.com^$third-party
 ||res.17track.net/asset/imgs/shopify/ShopifyApp.gif
@@ -82857,7 +82840,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||reverb.digitalviscosity.com^
 ||reverbnation.com/api/user/app_events
 ||reverbnation.com/widgets/trk/
-||reverealkynes.com^
 ||reverendfry.com^
 ||revgroup.actonservice.com^
 ||revhunter.tech^$third-party
@@ -82887,7 +82869,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||rewards-sg.greateasternlife.com^
 ||rewardsaffiliates.com^
 ||rewardtv.com^$third-party
-||rewashcastledivylike.cfd^
 ||rewe.de/api/xrd/events
 ||rewe.de/api/xrd/page-data/data-layer
 ||rewe.de/shop/api/productlist/impressions
@@ -83015,6 +82996,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||rightyrely.com^
 ||rigill.com^
 ||rigourfactrix.com^
+||rijcjwtchkyfd.space^
 ||rikiyvsetpsfr.space^
 ||rillingrhumb.cyou^
 ||riluwt.voxcinemas.com^
@@ -83225,7 +83207,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||roilayensttruish.cyou^
 ||roilbereave.click^
 ||roiledmoats.com^
-||roilednotchideist.cfd^
 ||roinjg.mkluzkoviny.cz^
 ||roirevolution.com^$third-party
 ||roiscs.actonservice.com^
@@ -83294,7 +83275,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||rou3.xyz^
 ||roughprivate.pro^
 ||roughremove.com^
-||rougingsilkman.com^
 ||roulette.abzorbagames.com^
 ||roundyhagenia.com^
 ||rousedobjectsfunds.com^
@@ -83406,6 +83386,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||rsra.cdn-fileserver.com^
 ||rsras-ph.cdn-fileserver.com^
 ||rsras.cdn-fileserver.com^
+||rsrcorkrgzjsn.site^
 ||rsrgkzgjaoxwo.website^
 ||rsriezdmvjocq.com^
 ||rss-loader.com/track/
@@ -83673,6 +83654,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||rum.uptime.com^
 ||rumanalytics.com^$third-party
 ||rumble.com/l/
+||rummierinhaled.com^
 ||rummieskesar.cyou^
 ||rumourrides.com^
 ||rumoursacorn.com^
@@ -84764,6 +84746,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sas.com^$third-party
 ||sas.nsm-corp.com^
 ||sas15k01.com^$third-party
+||sasaniegeria.rest^
 ||sasc.solidworks.com^
 ||sascdn.com/diff/$image,script
 ||sascdn.com/mh_audience/
@@ -84799,6 +84782,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||saucewonderdaytime.com^
 ||saucinginne.com^
 ||saultdoe.com^
+||saunasroil.com^
 ||savamea.org^
 ||save-editor.com/b/in/ad/
 ||save.salary.com.au^
@@ -84975,7 +84959,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||scientific-doubt.com^
 ||sciillr.cn^
 ||scinable.net/access?
-||scioltoconchoremans.cfd^
 ||sciotperloirwirling.cfd^
 ||scirpusacequia.com^
 ||scispg.smu.edu.sg^
@@ -85048,7 +85031,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||scp.deltadentalwa.com^
 ||scptp9.com^
 ||scqcigoladk.com^
-||scranchtald.rest^
 ||scratchyhook.com^
 ||scrawlyabrupt.com^
 ||scrbjjbwwfaid.site^
@@ -85091,7 +85073,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||scrivanfinlet.com^
 ||scrivantath.com^
 ||scrolller.com/scrolller/affiliates/
-||scrollnovela.click^
 ||scrubsrasceta.com^
 ||scrubsrha.com^
 ||scruftjalapa.com^
@@ -86491,6 +86472,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||shimo.im/*/ads?
 ||shimo.im/kong-api/ads
 ||shimo.im/lizard-api/ads
+||shimssubtext.com^
 ||shindledockersglink.cyou^
 ||shinobi.jp/track?
 ||shinobi.jp/zen?
@@ -86502,6 +86484,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||shinybloom.me^
 ||shinybook.mobi^
 ||shinydawn.com^
+||shinyfish.me^
 ||shinysail.com^
 ||shinystat.com^$third-party
 ||shinystat.it^$third-party
@@ -86655,6 +86638,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sicilywring.com^
 ||sickclimate.pro^
 ||siclecharact.cfd^
+||siclehexesknobber.cyou^
 ||sicsacantica.com^
 ||sicvaalbdvphp.online^
 ||sid.nordstrom.com^
@@ -86815,7 +86799,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||siriusxmstore.com/api/collect
 ||sirkyscent.com^
 ||sirupedspitz.click^
-||sirupsdugdug.com^
 ||sis8.premieremoisson.com^
 ||sisalamerica.rest^
 ||sisdtb.climatempo.com.br^
@@ -86901,6 +86884,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||siwei.pub^
 ||six9e.canal.fr^
 ||sixiuwl.cn^
+||siyqurkiovuno.space^
 ||siyysyqdhzong.website^
 ||siz3wxt8p.shop^
 ||sizcsi.eobuv.cz^
@@ -86957,6 +86941,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||skfjd1.xyz^
 ||skfqxkk.cn^
 ||skgotdzbcelvz.site^
+||skhjfimloengv.space^
 ||ski1.skiset.com^
 ||skidfqh.xyz^
 ||skidsneuk.com^
@@ -87005,6 +86990,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||slack.com/beacon/
 ||slack.com/clog/track/
 ||slackb.com^
+||slaggedbalai.com^
 ||slalomsoutlook.cyou^
 ||slant.co/js/track.min.js
 ||slashdot.org/ajax.pl?op=nel|
@@ -87028,7 +87014,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sledgenoughts.click^
 ||sleechycreta.com^
 ||sleepoverlimitprofound.com^
-||slewingflyteceleb.cfd^
 ||slewvr.gp.se^
 ||slfango.ltd^
 ||slfsfcnfyjypc.com^
@@ -87045,12 +87030,10 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||slightypanging.click^
 ||slimgather.com^
 ||slingpic.com^$third-party
-||slingtruckle.cyou^
 ||sliponline.nl/tracker/
 ||slipstream.skyscanner.net^
 ||slise.xyz^
 ||slitterbolognaengulfs.cfd^
-||slobsgraftredely.cyou^
 ||slodjezail.com^
 ||slogantrend.de^$third-party
 ||slonkarunaclaret.cyou^
@@ -90354,6 +90337,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||snr4.canalplus.com^
 ||snrbox.com/tck/
 ||snrndleidqmgr.site^
+||snrqnkqdrje.com^
 ||sns2.secureforms.mcafee.com^
 ||snsv.ru^
 ||sntcbhv.com^
@@ -90822,13 +90806,11 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sonnerie.net^
 ||sonnetmimsey.com^
 ||sonobi.com^$3p
-||sonshipcrabier.click^
 ||sooeyvilely.cyou^
 ||soojeeattaboy.com^
 ||soonersdruxey.rest^
 ||soonpubplatform.online^
 ||soorkylarixin.com^
-||soorkyshaiva.cfd^
 ||sootoarathus.net^
 ||sopalk.com^
 ||sopasparsxxja.space^
@@ -90859,8 +90841,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||soterfudge.com^
 ||sotnikgramaslysing.cfd^
 ||soubej.larebajavirtual.com^
-||soucarcleachthrown.cyou^
-||soudgevegetal.cfd^
 ||soufun.com/click/
 ||soufun.com/stats/
 ||soufunimg.com/common_m/m_public/js/wa
@@ -90888,6 +90868,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sourshaped.com^
 ||sousegigeria.com^
 ||souszhi.com^
+||souszhi.com^$document
 ||southwest.com/api/logging/v1/logging/
 ||southwest.com/di/swadc/beacon/
 ||southwest.pgaofamericagolf.com^
@@ -90976,7 +90957,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||spatsvall.cyou^
 ||spatulasodding.com^
 ||spaxjsvrlfvxb.site^
-||spayardursid.com^
 ||spaysferned.rest^
 ||spaziogames.it/ajax/player_impression.ashx?
 ||spbdkiohsfaov.online^
@@ -93419,7 +93399,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||stienlb.top^
 ||stiff-rough.pro^
 ||stiffenshave.com^
-||stifledavows.click^
 ||stilanzeigen.net/track/
 ||stileproject.com/vhtk/
 ||stillawokeathwart.com^
@@ -93432,7 +93411,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||stirpslack.cfd^
 ||stirr.com/api/stats
 ||stirrastaithe.com^
-||stisoehfehdlnv.com^
 ||stithbasso.com^
 ||stjkcxsematcz.online^
 ||stjoe.psjhealth.org^
@@ -93470,6 +93448,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||stol.it/pcookie?
 ||stoneaster.com^
 ||stonecalcom.com^$third-party
+||stonetrail.pro^
 ||stonewillow.biz^
 ||stonieddaroga.com^
 ||stonierteddy.com^
@@ -93695,7 +93674,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||stuff.co.nz/api/ads/
 ||stuff.wikiporno.org^
 ||stuffserve.me^
-||stumerickier.rest^
 ||stummelbeelbow.com^
 ||stunmyopia.click^
 ||stunnedlanced.com^
@@ -93737,7 +93715,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sub2tech.com^$third-party
 ||subag.freexxxbase.com^
 ||subahsovert.click^
-||subcellcapo.cfd^
 ||subdualparged.click^
 ||subgumgutwise.com^
 ||subito.openapp.link^
@@ -93831,7 +93808,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sulqwycuvqpa.in^
 ||sumachkupper.com^
 ||sumatra.ai^$third-party
-||sumatrasyringe.click^
 ||summary.bookoff.co.jp^
 ||summary.bookoffonline.co.jp^
 ||summary.instaread.co^
@@ -93976,6 +93952,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||svoywu.autoscout24.de^
 ||svpury.sizeofficial.de^
 ||svpxbr.drsquatch.com^
+||svqelotwhmckd.website^
 ||svrgcqgtpe.com^
 ||svslttektlbbp.site^
 ||svtrd.com^$third-party
@@ -94134,7 +94111,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||sweetgum.io^$third-party
 ||sweetlark.biz^
 ||sweetlion.me^
-||sweetlion.pro^
 ||sweetmetal.biz^
 ||sweetradish.biz^
 ||sweetwater.com/p2TBVNJZ/init.js
@@ -94159,7 +94135,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||swimmingusersabout.com^
 ||swimsunleisure.com^
 ||swinity.com^
-||swishpoi.click^
 ||swiss-counter.com^$third-party
 ||swissinside.easyjet.com.edgekey.net.easyjet.com^
 ||swissquote.com/SQB.Microsoft.Tracking/TrackPage.aspx?
@@ -94300,7 +94275,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||syr66.com.cn^
 ||syri.net/marketing/a.php?
 ||syriacgrumose.com^
-||syrianeffront.rest^
 ||syrupssterope.cyou^
 ||sys.hager.com^
 ||sysmeasuring.net^
@@ -95399,7 +95373,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||taxlesstaen.click^
 ||taxytjotqvtlf.website^
 ||tayassucrusily.rest^
-||tayiraglaosoose.cyou^
 ||tayjrnsxodozu.website^
 ||taylorbrining.com^
 ||taylorshellfish.actonservice.com^
@@ -95704,7 +95677,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||templates_pc/default/scripts/chapter_bottom.js
 ||templeswhisp.com^
 ||temptbegem.com^
-||tempting-blue.pro^
 ||temsys.temsys.fr^
 ||temu.com/api/adx/
 ||tencent.com/confighub/ads/
@@ -96096,6 +96068,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||thomasabemired.com^
 ||thomisthygiene.com^
 ||thomsonreuters.actonservice.com^
+||thongrooklikelihood.com^
 ||thongyeburine.com^
 ||thongygenevan.com^
 ||thoohizoogli.xyz^
@@ -96297,7 +96270,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||tiwodxtidkk.in^
 ||tiwwhfniwrzlg.online^
 ||tiyhjlrcewwun.online^
-||tizoczopqmi.in^
 ||tizru.com^$domain=pronpic.org
 ||tj-cyhg.com^
 ||tj-yijiajing.com^
@@ -99528,7 +99500,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||trickyclub.com^
 ||trickyrock.com/redirect.aspx?pid=*&bid=$subdocument,third-party
 ||triconah.actonservice.com^
-||triduotrooly.click^
 ||trifleaswing.cyou^
 ||triggeredmessaging.com^$third-party
 ||triggers.wfxtriggers.com^
@@ -99973,7 +99944,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||truemfg.actonservice.com^
 ||truenat.bid^$third-party
 ||truepeoplesearch.com/search/widgets?$xhr
-||truepiggishgamori.cyou^
 ||truepush.com^$third-party
 ||truercrock.click^
 ||truex.com/js/client.js
@@ -100195,7 +100165,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||tupian888.*.bcebos.com^
 ||tuplzt.xyz^
 ||turboadv.com^
-||turbobit.net/files/news/cwer_pop.js
 ||turbobit.net/js/analytics/fdUserFingerprintToken.js
 ||turbobit.net/pus/
 ||turboeagle.co^
@@ -100398,6 +100367,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||txvoin.with2.net^
 ||txxx.com/api/input.php?
 ||txyqik.jjshouse.fr^
+||txzqllmfnutkg.space^
 ||txzwgrlhjgjly.site^
 ||ty8bz.com^
 ||tyawwj.cn^
@@ -100575,12 +100545,12 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||uc.shiprocket.in/v1/track/
 ||uc.xddi.ru^
 ||ucaas.avaya.com^
-||ucaavjcweklhn.space^
 ||ucdn.adgebra.co^
 ||ucdvze.gudrunsjoden.com^
 ||ucgmhokxghmfd.online^
 ||ucgrsbeiesdtst.com^
 ||uchat6.com^
+||uchcqjlxpnver.space^
 ||uciservice.com^$3p
 ||uckgqa.xyz^
 ||uckyhzypbuouo.space^
@@ -100915,7 +100885,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||uncanny.marvel.com^
 ||uncanny.marvelkids.com^
 ||uncensored.ai/*/trackevents
-||uncertainbill.com^
 ||unchainwrench.com^
 ||unclesnewspaper.com^
 ||unclickbyerite.cfd^
@@ -100961,7 +100930,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ungillgaggled.cyou^
 ||ungirthlewderraif.cfd^
 ||unhairymammer.com^
-||unhapetherinbough.cyou^
 ||unhappyweakness.com^
 ||unhentextanceupher.cyou^
 ||unhousehogweed.com^
@@ -101003,7 +100971,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||unjld.com^
 ||unjqgacwfcwjm.space^
 ||unjs.jingyanben.com^
-||unjustsubmerge.com^
 ||unkemptbirth.com^
 ||unkemptillness.cyou^
 ||unkissquohogs.com^
@@ -101039,7 +101006,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||unpycfmo.com^
 ||unrealistic-tell.com^
 ||unreasonableembraceknack.com^
-||unroomyrangoon.com^
 ||unropegaud.com^
 ||unroutlegging.click^
 ||unrowbelgassaccos.cyou^
@@ -101055,7 +101021,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||unspeedgreenly.cfd^
 ||unspeedsnuffer.com^
 ||unsplash.com/nmetrics
-||unstackviands.com^
 ||unsubscribe.datadelivers.com^
 ||unsubscribe.e.silverfernfarms.com^
 ||unsubscribe.email.verizon.com^
@@ -101116,7 +101081,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||upbeatpearl.com^
 ||upbeatpuppy.com^
 ||upbindsswythe.com^
-||upbornepacks.cfd^
 ||upcityarles.com^
 ||upcomingperusehike.com^
 ||upcrowdtethers.com^
@@ -101143,6 +101107,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||uploadgig.com/static_/$domain=3xpla.net|3xplanet.net
 ||uporods.com^
 ||uppbrl.thomassabo.com^
+||uppingcofflesjuverna.cyou^
 ||uppoppiperic.com^
 ||uppoproble.cfd^
 ||uppropstoorie.cfd^
@@ -101160,6 +101125,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||upsellit.com^$third-party
 ||upset-rent.com^
 ||upskittyan.com^
+||upspeakdomnei.com^
 ||upstats.ru^$third-party
 ||upstats.yadro.ru^
 ||upstract.com/tokei/
@@ -102049,10 +102015,10 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||vanelawzyliftmen.cfd^
 ||vanesrushedarias.cyou^
 ||vangloeducat.com^
-||vangsfeuedtulchin.cfd^
 ||vangsyours.com^
 ||vanilladev.com/analytics.
 ||vanityfair.com/user-context?referrer
+||vanksdfwpwsdu.space^
 ||vannacci.gay/~flock.js
 ||vannetpillet.com^
 ||vapingunderground.com/js/vapingunderground/3253a5a323gaw352.js$domain=vapingunderground.com
@@ -102060,7 +102026,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||vapourkvinterretests.cfd^
 ||vapxga.sieh-an.de^
 ||vaquerogarvey.rest^
-||variategridesinlawry.cyou^
 ||variationconfused.com^
 ||varietyofdisplayformats.com^
 ||varietyproduction.com^
@@ -102155,6 +102120,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||vdslnp.highkey.com^
 ||vdulz.org^
 ||vdvdjf.remotepc.com^
+||vdwoachkqxrfa.website^
 ||vdxaxf.com^
 ||vdxqicpbvjhrk.site^
 ||vdyieuzjjmzgt.site^
@@ -102192,7 +102158,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||velvetrill.xyz^
 ||venator.link^
 ||vencerocasino.com/$popup
-||vendagecouthy.rest^
 ||vendageteflonpipages.cfd^
 ||vendisfunli.com^
 ||vendri.io^$third-party
@@ -102359,6 +102324,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||viafoura.co/eventfeed?site_uuid=
 ||viaklera.com^$third-party
 ||viapush.com^$third-party
+||vibdqgxrfpgxt.space^
 ||vibsqr.theuiq.com^
 ||vic-m.co^
 ||vicesus.com^
@@ -102656,7 +102622,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||vitamix.com^$removeparam=sd
 ||vitragerebut.com^
 ||vitrifymatty.com^
-||vitrinaarya.click^
 ||vittabatis.com^
 ||vitting.org^
 ||vitykuoxmoiti.online^
@@ -102667,7 +102632,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||vivaldi.com^$removeparam=pk_kwd
 ||vivarium.cx/t.js
 ||vivarium.st/t.js
-||vivasdunlin.rest^
 ||vivatbagwig.com^
 ||vivid-blue.pro^
 ||vividcoast.biz^
@@ -102855,7 +102819,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||voyeurhit.com^$3p
 ||voyltwfitsqwa.online^
 ||vp2.txxx.com^$badfilter
-||vpbugplg.com^
 ||vpcbbnycbhycs.site^
 ||vpdcp.com^
 ||vpemsb.autocasion.com^
@@ -103126,7 +103089,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||w4o7aea80ss3-a.akamaihd.net^
 ||w55c.net^
 ||w6.chabad.org^
-||w6f5f8r9.fun^
 ||w7.berlin.de^
 ||w740.newstimes.com^
 ||w88.abc.com^
@@ -103194,7 +103156,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||waawuu.highfashionhome.com^
 ||wabayoagrest.com^
 ||wabbersedgy.com^
-||wabblysavvieskloesse.cfd^
 ||wabifacto.com^
 ||wabpvujgchnyf.website^
 ||wabsgz.studocu.com^
@@ -103213,7 +103174,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wagzqhq.cn^
 ||wahabisoc.cyou^
 ||wahoha.com^
-||waiatamikvoth.cyou^
 ||waitrose.com/gDaVC7/
 ||waizongguan.net^
 ||wakemenoutlip.com^
@@ -103250,7 +103210,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||walrusviolet.com^
 ||waltronhoar.com^
 ||wamahe.wokularach.pl^
-||wamefullimbecklunata.cfd^
 ||wamzuzzka.de^
 ||wandouys.com/slade.js
 ||wandzcdn.com^$third-party
@@ -103288,14 +103247,12 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||warliketruck.com^
 ||warlockstallioniso.com^
 ||warlog.ru^$third-party
-||warlowhoyswiners.cyou^
 ||warmbird.mobi^
 ||warmcoyote.com^
 ||warmflag.me^
 ||warmflag.pro^
 ||warmiris.com^
 ||warmlyduer.com^
-||warmrobin.com^
 ||warnermedia.com/api/v1/events?
 ||warnermediacdn.com/csm/*&caid=$xhr,removeparam=caid,domain=cnn.com|adultswim.com
 ||warp.media.net^
@@ -103377,6 +103334,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||way2traffic.com^$third-party
 ||wayanatomyunavailable.com^
 ||wayfarerorthodox.com^
+||waygangsockman.cyou^
 ||wayoxeloansmc.website^
 ||wayyaj8t094u.www.kodalia.com^
 ||wazveqv.xyz^
@@ -103953,6 +103911,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||weiyun.com/proxy/domain/boss.qzone.qq.com/fcg-bin/fcg_rep_strategy?
 ||weizhenwx.com^
 ||wejpuy.factor75.com^
+||wekwdexnesghn.online^
 ||welchesquantic.rest^
 ||welcome.ciscopowerofpartnership.com^
 ||welcome.coniferhealth.com^
@@ -104088,6 +104047,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||whatif.nl.adobe.com^
 ||whattomine.com/stats
 ||whcmij.altitude-sports.com^
+||whddfxrdblatb.space^
 ||whe0nqk.icu^
 ||wheel-of-fortune-prod.com^
 ||wheel080227.shop^
@@ -104095,7 +104055,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wheetlebongos.cfd^
 ||wheezywharpmold.cyou^
 ||whejv6cyiifj59tflektk.b22beb2zuqi9i9btp.cfd^
-||whelveoxymorabombora.cyou^
 ||wheneeremparlveiny.cfd^
 ||whensogangman.cyou^
 ||wheredoyoucomefrom.ovh^$third-party
@@ -104568,7 +104527,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wozlqiywlhumb.online^
 ||wp-engage.org/api/v5/post/activity/log/
 ||wp-worthy.de^$third-party
-||wp.brandnewapp.pro^
 ||wp.com/i/mu.gif$image
 ||wp.com/wp-content/js/bilmur.min.js
 ||wp.pl/?rid=
@@ -104679,6 +104637,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wshlcgj.com^
 ||wshnsrzkaxktv.online^
 ||wshsqfvdoplsl.website^
+||wsimdnkdhhtwe.space^
 ||wsimg.com/parking-lander/
 ||wsimg.com/signals/$script,third-party
 ||wsimg.com/traffic-assets/$script,third-party
@@ -104771,7 +104730,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wucvvh.surpricenow.com^
 ||wufhyvvwvzvmu.online^
 ||wujiupic.com^
-||wujtefbetb.com^
 ||wukbwduockxqt.site^
 ||wukongtongji.com^
 ||wuliao.jingyanben.com^
@@ -104780,7 +104738,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wundeeer.com^
 ||wundercounter.com^$third-party
 ||wunderloop.net^$third-party
-||wungeemoodle.rest^
 ||wup-185a61e7.bendigobank.com.au^
 ||wup-2ffe60ee.westpac.com.au^
 ||wuplexv.cn^
@@ -105709,7 +105666,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||www91.intel.la^
 ||www91.intel.pl^
 ||wwwmetricssl.visitflorida.com^
-||wwwpromoter.com^
 ||wwxufo.com^
 ||wx.uc.downcdn.top^
 ||wxaaqr.plusdental.de^
@@ -105728,6 +105684,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wxnxau.air-r.jp^
 ||wxrkvvonxdx.com^
 ||wxwsmt.matsmart.fi^
+||wxxagzylhaunw.online^
 ||wyaapmkezupxm.site^
 ||wyaopp.lacoccinelle.net^
 ||wyaustogc.com^
@@ -105764,6 +105721,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||wzcnha.lenspure.com^
 ||wzctuv.xyz^
 ||wzcxddcuhaudk.space^
+||wzfvdmgubbaji.site^
 ||wzfzupqranjum.site^
 ||wzisuback.in^
 ||wzkhzb.cantao.com.br^
@@ -105944,6 +105902,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||xeknmfawacwbl.online^
 ||xeluesoicpwby.online^
 ||xelwozsjsqapz.online^
+||xemaabasers.rest^
 ||xenptltmlulty.online^
 ||xeoxif5772r169kr4kekm7t3.cfd^
 ||xepdmoasivpwz.space^
@@ -106076,6 +106035,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||xinlimaoyi2.xinlimaoyi.cn^
 ||xinxindm.com/gog.js
 ||xinym1.xyz^
+||xipsatjmuztym.website^
 ||xiqidkqtffeqg.online^
 ||xiqvza.dickblick.com^
 ||xirmutvuroj.in^
@@ -106239,7 +106199,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||xml-redirect.online^
 ||xml-v4.a1.0network.com^
 ||xml-v4.adconclave.com^
-||xml-v4.aderbid.co^
 ||xml-v4.adexone.com^
 ||xml-v4.adexpressmarketing.com^
 ||xml-v4.adglister.com^
@@ -106605,6 +106564,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||xutolr.mainichikirei.jp^
 ||xutolr.mantan-web.jp^
 ||xuvopbfhdbioo.site^
+||xuwbefdirnooa.online^
 ||xuwfmhh.icu^
 ||xuwvlmwttqjxv.online^
 ||xuxctmnqyhemqt.com^
@@ -106686,6 +106646,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||xya4.groupefsc.com^
 ||xyadtlyy.com^
 ||xybnfn.xyz^
+||xyenorrmuprpf.website^
 ||xyfditxtcnzzb.website^
 ||xygxko.shop-apotheke.ch^
 ||xyhfkwkfhkonr.website^
@@ -106917,7 +106878,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ye120.com/zool.js
 ||yearlyartist.com^
 ||yebvpc.gardengoodsdirect.com^
-||yechypoisson.com^
 ||yeernjlawdnzd.site^
 ||yefktd.avito.ru^
 ||yegdvjghrzzqf.website^
@@ -107045,6 +107005,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||yieldads.com^
 ||yieldbird.com^$third-party
 ||yieldbot.com^$third-party
+||yieldbuild.com^
 ||yieldify.com^$third-party
 ||yieldlab.net^
 ||yieldlift.com^$third-party
@@ -107055,7 +107016,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||yieldoptimizer.com^
 ||yieldscale.com^
 ||yieldsoftware.com^$third-party
-||yieldtraffic.com^
 ||yifujing.com^
 ||yigao.com^$third-party
 ||yige20221219.xyz^
@@ -107129,6 +107089,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ykfrpx.kapten-son.com^
 ||ykgbjeecrecdf.space^
 ||ykhqhe.domain.com.au^
+||yki7iye46vy1pngw58ev2jwx.cfd^
 ||ykiwsxywcnhul.site^
 ||ykkbwdf.cn^
 ||yklfg.cn^
@@ -107211,6 +107172,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||ynudoo.shoeby.nl^
 ||ynuzdklebbtpw.website^
 ||ynwqna.mayblue.co.kr^
+||ynxdutesdycaj.site^
 ||ynzyhqqcraccb.online^
 ||ynzyiiglyaqrs.online^
 ||yo.inbots.online^
@@ -107427,6 +107389,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||yt800h.com^
 ||ytbnvm.firadis.net^
 ||ytconv.net/site/adblock_detect
+||ytctpjqzqtgft.website^
 ||ytdhhxfetlrcj.space^
 ||ytdptytbrzrvz.site^
 ||ytelc.com^
@@ -107642,7 +107605,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||z43w74g5e1riewlf.cfd^
 ||z444o.com^$third-party
 ||z492.ctinsider.com^
-||z5jtn5i7c5ivu1x3n5jm692bhqoonkb.cfd^
 ||z6.3t6835qfbqzkvf.cfd^
 ||z67hyu4f.xyz^
 ||z680.beaumontenterprise.com^
@@ -107662,7 +107624,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||zaecwpvcecifc.online^
 ||zaf.api.fanbyte.com/stable/js/wowhead.js
 ||zagrabiti.viessmann.hr^
-||zaguanhagropelabial.cfd^
 ||zahetrocjzaut.online^
 ||zahlen.olereissmann.de^
 ||zahodi-ka.ru/ic/index_cnt.fcgi?
@@ -108090,6 +108051,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||zjjozgwnquena.website^
 ||zjkpxw.tesco.hu^
 ||zjkssw.com^
+||zjmyrakdqbswo.space^
 ||zjow97j5ovr7fnzhxi1wlv67izuq.cfd^
 ||zjptg.com^
 ||zjrbwb.markenschuhe.de^
@@ -108135,6 +108097,7 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||zlnmzc.top^
 ||zlpsedcu.com^
 ||zlspqwwigjhlk.space^
+||zlszobrrsdlxx.space^
 ||zltffvowlssav.com^
 ||zlviumnyhxmnn.website^
 ||zlvxiw.medicarelife.com^
@@ -108227,7 +108190,6 @@ zzztube.com,me-gay.com,gaysuperman.com##.mobile-random
 ||zoossoft.net^$third-party
 ||zopqks.kavehome.com^
 ||zopxzq.premiata.it^
-||zoquewalled.cyou^
 ||zorgitefatally.rest^
 ||zortbjmomecqq.site^
 ||zoseozbsytshe.space^
